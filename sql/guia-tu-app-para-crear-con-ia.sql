@@ -9,7 +9,7 @@ values ('Elige e instala tu app para crear con IA',
   'En los videos la IA arma una página completa en minutos, y eso no pasa en un chat: pasa en una app que trabaja dentro de una carpeta de tu computador. Aquí eliges la tuya según lo que ya tienes, la instalas y le pides tu primera página, sabiendo qué le permites.',
   0, true, false, false,
   '{"Formación","Desarrollo","Claude","ChatGPT"}',
-  'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1795873985000_tu-app-para-crear-con-ia.html',
+  'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1795876663000_tu-app-para-crear-con-ia.html',
   'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/portadas/1795873985000_tu-app-para-crear-con-ia.jpg',
   'tu-app-para-crear-con-ia');
 
