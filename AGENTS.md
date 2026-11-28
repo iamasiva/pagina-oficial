@@ -18,7 +18,8 @@ No preguntes "¿publico?". Para cambios del sitio, el commit y el push son el ci
 
 - Nunca subas `trabajo/`, `.claude/`, `node_modules/` ni SQL con contenido de pago: están en `.gitignore`, no los fuerces con `-f`.
 - Nunca hagas `git push --force`, `git reset --hard` ni reescribas el historial.
-- Nunca ejecutes SQL contra Supabase, cobres, ni envíes correos o mensajes a clientes sin que Sergio lo confirme en el chat.
+- Nunca ejecutes SQL de estructura o de permisos, borres datos, cobres, ni envíes correos o mensajes a clientes sin que Sergio lo confirme en el chat.
+- Las filas de la tabla `guides` que salen de un recurso nuevo o de una corrección sí las insertas o cambias tú, por la API REST con la llave de servicio: las nuevas entran con `publicada = false`. Deja el `.sql` en `sql/` como registro de lo aplicado. (Lo autorizó Sergio el 28 nov 2026.)
 - Nunca pongas claves, tokens ni enlaces privados en el código ni en los mensajes de commit.
 
 ## Estilo

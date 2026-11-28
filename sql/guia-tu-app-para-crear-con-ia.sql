@@ -1,5 +1,6 @@
 -- Básico "Elige e instala tu app para crear con IA" (guía 80, 28 nov 2026). Plan 04 del ciclo planificar, ejecutar, revisar.
--- Fila NUEVA. Archivos ya subidos a Storage. Correr en Supabase > SQL Editor.
+-- Fila NUEVA. Aplicada por REST el 28 nov 2026 (id 1ca00113-7bc5-4ce0-9642-ba13f6169cf9), con autorización de Sergio.
+-- Este archivo queda como registro de lo aplicado.
 -- Entra despublicada: /r/tu-app-para-crear-con-ia y ver-recurso.html?r=tu-app-para-crear-con-ia funcionan
 -- por link directo para revisarla, pero no sale en el catálogo hasta encenderla.
 -- El slug no se cambia nunca: las demás guías van a enlazar a este básico (clave app-crear en im_basicos).
