@@ -27,12 +27,12 @@ select titulo, slug, es_premium, publicada from public.guides where slug = '99-c
 -- arma una línea por código). Ya aplicado por API con service role:
 -- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1789146952000_99-codigos-google-flow-v2.html' where slug = '99-codigos-google-flow';
 
--- 2026-11-28: v3 del HTML (plan 05 del ciclo planificar, ejecutar, revisar). Cambia solo contenido_url;
--- título, slug, portada, categorías y descripción siguen igual. Archivo nuevo ya subido a Storage.
+-- 2026-11-28 y 2026-12-01: v3 del HTML (plan 05 del ciclo planificar, ejecutar, revisar). Cambia solo contenido_url;
+-- título, slug, portada, categorías y descripción siguen igual.
 -- Lo nuevo: "Para esta guía necesitas: Google Flow", la idea de aspecto y movimiento, "Prueba uno ahora" con dos animaciones,
 -- el muestrario con 21 códigos probados de verdad (imágenes y videos en contenido/1795896772000_flow99-*),
 -- la clase de cada código con su filtro, "Si no sale" y el idioma con la prueba real. /silhouette y /manualfocus tienen instrucción nueva.
--- PENDIENTE: lo aplica la revisión por REST después de aprobar. Mientras tanto sigue en vivo la v2.
--- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1795898251000_99-codigos-google-flow.html' where id = 'f6538a19-cdea-43b2-8028-ceba43616194';
+-- Aplicado por REST el 1 dic 2026, en la revisión, con la guía ya corregida. Este archivo queda como registro.
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796165778000_99-codigos-google-flow.html' where id = 'f6538a19-cdea-43b2-8028-ceba43616194';
 -- Para volver atrás, la v2:
 -- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1789146952000_99-codigos-google-flow-v2.html' where id = 'f6538a19-cdea-43b2-8028-ceba43616194';
