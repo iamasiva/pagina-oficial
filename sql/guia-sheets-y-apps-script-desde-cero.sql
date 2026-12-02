@@ -1,0 +1,20 @@
+-- Guía 82 "Google Sheets y Apps Script desde cero" (básico, plan 06 de la actualización de recursos, 1 dic 2026).
+-- Fila NUEVA. Aplicada por REST el 1 dic 2026 (id 4dd3f99e-0853-474b-ad09-3fdf055c420f), con la autorización de Sergio del 28 nov.
+-- Este archivo queda como registro de lo aplicado.
+-- Entra despublicada: /r/sheets-y-apps-script-desde-cero y ver-recurso.html?r=sheets-y-apps-script-desde-cero funcionan por link directo,
+-- pero no sale en el catálogo hasta que Sergio la encienda después de la revisión.
+-- Clave del básico aprendido (im_basicos): sheets.
+insert into public.guides (titulo, descripcion, precio, es_gratis, es_premium, publicada, categorias, contenido_url, portada_url, slug)
+values ('Google Sheets y Apps Script desde cero',
+  '¿Una guía te dice "pégalo en Apps Script y publícalo" y te quedas en blanco? Aquí montas tu primera app dentro de una hoja de Google, paso a paso y con animaciones: dónde se pega, qué permiso das, por qué un cambio no se ve y cómo quitarlo.',
+  0, true, false, false,
+  '{"Formación","Automatización","PRODUCTIVIDAD"}',
+  'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796169673000_sheets-y-apps-script-desde-cero.html',
+  'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/portadas/1796169673000_sheets-y-apps-script-desde-cero.jpg',
+  'sheets-y-apps-script-desde-cero');
+
+-- Verificación
+select titulo, slug, es_premium, publicada from public.guides where slug = 'sheets-y-apps-script-desde-cero';
+
+-- Para encenderla en el catálogo cuando Sergio lo decida:
+-- update public.guides set publicada = true where slug = 'sheets-y-apps-script-desde-cero';
