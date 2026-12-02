@@ -18,3 +18,10 @@ select titulo, slug, es_premium, publicada from public.guides where slug = 'reto
 
 -- Encendida en el catálogo por REST el 1 dic 2026, a pedido de Sergio (el video cierra con "comenta RETO"):
 update public.guides set publicada = true where slug = 'reto-7-dias-ia';
+
+-- Corrección de Sergio, aplicada por REST el 1 dic 2026: cada día marca el orden (curso, después el ejercicio),
+-- los problemas pasan a llamarse ejercicios de práctica de IA MASIVA y el certificado se atribuye a Anthropic.
+update public.guides set
+  contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796170855000_reto-7-dias-ia.html',
+  descripcion = '¿Quieres empezar el año sabiendo de IA de verdad? Haz el reto de 7 días con los cursos oficiales de Anthropic, gratis y con el certificado que emite Anthropic. Cada día trae un video animado y un ejercicio para practicar lo aprendido.'
+where slug = 'reto-7-dias-ia';
