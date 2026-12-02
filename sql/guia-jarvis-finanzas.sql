@@ -16,3 +16,15 @@ Tus datos nunca salen de tu cuenta de Google: la hoja es tuya, Jarvis corre en t
   'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/portadas/1788358336000_jarvis-finanzas-google.jpg',
   'jarvis-finanzas-google'
 );
+
+-- Actualización del 2 dic 2026 (plan 07 de la actualización de recursos). SIN APLICAR: espera la revisión.
+-- La guía se editó en su sitio: bloque "Para esta guía necesitas" con los básicos de Sheets, clave de API y Gemini,
+-- nombres reales de las pantallas, permiso limitado a la hoja (@OnlyCurrentDoc), las casillas del permiso, el
+-- dashboard en español, qué sale de la hoja hacia Groq y cuatro animaciones. Contenido probado en una copia de
+-- la plantilla el 2 dic. La descripción ya no dice que los datos no salen de Google ni que todo es gratis.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796224348000_jarvis-finanzas-google.html',
+    descripcion = 'Deja de anotar gastos a mano: Jarvis es un asistente al que le escribes "uber 23.000" desde el celular y lo guarda en tu propio Sheets, gratis y sin escribir código. Y si tienes Gemini en Sheets, un dashboard que se arma solo con tus datos.'
+where id = '4cda7653-3b00-4fe9-81ed-53e2ebb20528';
+-- Para volver a la versión anterior:
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1788358336000_jarvis-finanzas-google.html', descripcion = 'Deja de anotar gastos a mano: esta guía te monta un dashboard que Gemini arma en tu propio Sheets y a Jarvis, un asistente al que le escribes "uber 23.000" desde el celular y lo registra solo. Gratis, sin apps de pago y sin escribir código.' where id = '4cda7653-3b00-4fe9-81ed-53e2ebb20528';
