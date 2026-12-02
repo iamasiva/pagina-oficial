@@ -18,3 +18,12 @@ select titulo, slug, es_premium, publicada from public.guides where slug = 'tu-p
 
 -- Para encenderla en el catálogo cuando Sergio lo decida:
 -- update public.guides set publicada = true where slug = 'tu-primera-clave-de-api';
+
+-- Revisión del 2 dic 2026 (aplicada por REST el mismo día; la fila sigue despublicada).
+-- La versión revisada le da su propia animación al paso de copiar y guardar, quita tres afirmaciones sin fuente
+-- y nombra lo que la consola trae de más (el lápiz, Select Models, el nombre de la cuenta y del proyecto).
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796220695000_tu-primera-clave-de-api.html'
+where slug = 'tu-primera-clave-de-api';
+-- Para volver a la versión de la ejecución:
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796219566000_tu-primera-clave-de-api.html' where slug = 'tu-primera-clave-de-api';
