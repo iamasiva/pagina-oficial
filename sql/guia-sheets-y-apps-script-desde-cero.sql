@@ -18,3 +18,12 @@ select titulo, slug, es_premium, publicada from public.guides where slug = 'shee
 
 -- Para encenderla en el catálogo cuando Sergio lo decida:
 -- update public.guides set publicada = true where slug = 'sheets-y-apps-script-desde-cero';
+
+-- Revisión del 1 dic 2026 (aplicada por REST el mismo día; la fila sigue despublicada).
+-- La versión revisada suma las animaciones del paso 1 y del paso 6, completa la ventana de permisos con los renglones
+-- que faltaban y nombra lo que la pantalla trae de más (dos botones Copiar, el aviso de bibliotecas, la URL de Biblioteca).
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796172106000_sheets-y-apps-script-desde-cero.html'
+where slug = 'sheets-y-apps-script-desde-cero';
+-- Para volver a la versión de la ejecución:
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796169673000_sheets-y-apps-script-desde-cero.html' where slug = 'sheets-y-apps-script-desde-cero';
