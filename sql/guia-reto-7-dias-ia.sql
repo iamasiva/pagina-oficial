@@ -16,5 +16,5 @@ values ('Reto: empieza el año sabiendo de IA en 7 días',
 -- Verificación
 select titulo, slug, es_premium, publicada from public.guides where slug = 'reto-7-dias-ia';
 
--- Para encenderla en el catálogo el día del video:
--- update public.guides set publicada = true where slug = 'reto-7-dias-ia';
+-- Encendida en el catálogo por REST el 1 dic 2026, a pedido de Sergio (el video cierra con "comenta RETO"):
+update public.guides set publicada = true where slug = 'reto-7-dias-ia';
