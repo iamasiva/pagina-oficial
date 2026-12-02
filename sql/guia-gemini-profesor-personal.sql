@@ -23,3 +23,23 @@ select titulo, slug, es_premium, publicada from public.guides where slug = 'gemi
 
 -- El día del video (si prefieres SQL en vez del admin):
 -- update public.guides set publicada = true where slug = 'gemini-profesor-personal';
+
+
+-- 2 dic 2026 · Plan 09 (ejecutó Claude Opus 5.5): versión actualizada de la guía, misma fila y mismo slug.
+-- SIN APLICAR: la fila sigue con la versión del 17 sep hasta la revisión.
+-- Qué cambia: ya no depende del video. "Para esta guía necesitas" con los básicos de Gemini y Gemini Notebook;
+-- cada una de las cuatro formas abre con "Cómo entrar" (dónde está hoy y en qué equipo), con "qué debes ver" y
+-- "si no lo ves"; nombres vigentes (Playground en aistudio.google.com/live, Build > New app, Gemini Notebook,
+-- formatos Análisis detallado, Resumen, Opinión y Debate); pieza "¿Qué le dices ahora?"; botón para copiar las
+-- cinco frases; tres animaciones. Los prompts no cambian. Probado el 2 dic en la cuenta de Sergio (dos chats y un
+-- cuaderno de prueba, borrados) y con una sesión de pantalla compartida que hizo Sergio.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796233420000_gemini-profesor-personal.html',
+    descripcion = 'Puedes compartirle la pantalla a Gemini y salir sin aprender nada, porque la IA te lo hizo todo. Esta guía te lleva a las cuatro formas de aprender gratis con Google y te enseña cómo hablarle a cada una, con los prompts y las frases exactas.'
+where id = '60e98ab4-1cf0-4d18-ad98-1152044b9bd2';
+
+-- Camino de vuelta (vuelve a la versión del 17 sep 2026):
+-- update public.guides
+-- set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1789650581000_gemini-profesor-personal.html',
+--     descripcion = 'Puedes compartirle la pantalla a Gemini, seguir el video perfecto y salir sin aprender nada, porque la IA te lo hizo todo. Esta guía enseña cómo hablarle a las cuatro formas de aprender gratis con Google, con los prompts y las frases exactas.'
+-- where id = '60e98ab4-1cf0-4d18-ad98-1152044b9bd2';
