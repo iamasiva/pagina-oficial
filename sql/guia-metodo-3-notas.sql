@@ -17,3 +17,23 @@ values
 
 -- Verificación: debe devolver la guía con su slug y las dos URLs
 select titulo, slug, es_premium, publicada from public.guides where slug = 'metodo-3-notas';
+
+
+-- 2 dic 2026 · Plan 08 (ejecutó Claude Opus 5.5): versión actualizada de la guía, misma fila y mismo slug.
+-- SIN APLICAR: la fila sigue con la versión anterior hasta la revisión.
+-- Qué cambia: "Para esta guía necesitas" con el básico de Gemini Notebook; el nombre vigente (Gemini Notebook);
+-- el bloque 04 ya no enseña a convertir la nota en fuente, porque Gemini Notebook dejó de pedirlo (la nota cae sola
+-- en Fuentes, pero suelta y fuera de la categoría), sino a meterla en su categoría y renombrarla; pieza
+-- "¿La nota entra o no entra?"; cuatro animaciones; "qué debes ver" y "si no lo ves" en cada paso; checklist que se
+-- guarda en el navegador; pregunta de prueba al final. Los tres prompts no cambian. Probado el 2 dic en un cuaderno
+-- de prueba con seis fuentes inventadas, borrado al terminar.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796228668000_metodo-3-notas.html',
+    descripcion = 'Tu cuaderno de Gemini Notebook te omite datos, responde con la fuente equivocada y te diluye las respuestas. No es por la cantidad de fuentes, es por el desorden. Este método de 3 notas por categoría lo arregla en 5 pasos y al final compruebas que no perdiste nada.'
+where id = 'b0ce9886-4bcf-4541-b54a-c71abc42c972';
+
+-- Camino de vuelta (vuelve a la versión del 5 sep 2026):
+-- update public.guides
+-- set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1788620832000_metodo-3-notas.html',
+--     descripcion = 'Tu cuaderno de Gemini Notebooks te omite datos, responde con la fuente equivocada y te diluye las respuestas. No es por la cantidad de fuentes, es por el desorden. Este método de 3 notas por categoría lo arregla en 5 pasos.'
+-- where id = 'b0ce9886-4bcf-4541-b54a-c71abc42c972';
