@@ -25,7 +25,8 @@ select titulo, slug, es_premium, publicada from public.guides where slug = '12-c
 
 
 -- 2 dic 2026 · Plan 11 (ejecutó Claude Opus 5.5): versión actualizada de la guía, misma fila y mismo slug.
--- Fila 868dd8d2-db92-48ce-8519-4aeb68caa631. SIN APLICAR: queda para después de la revisión (Claude Fable 5.2).
+-- Fila 868dd8d2-db92-48ce-8519-4aeb68caa631.
+-- APLICADA el 2 dic 2026 por la API REST, después de la revisión (Claude Fable 5.2), con la versión corregida.
 -- Qué cambia: la lista, el orden, los títulos (salvo el 3 y el 11) y los doce prompts siguen iguales. Cada "Dónde está" pasa al
 -- camino de hoy (el + de la caja, Más herramientas, la @ y Más > Personalizar; el botón Herramientas ya no existe) con
 -- un botón "Ver dónde está" que reproduce su animación dentro de la ficha (nueve escenas). Cada ficha suma "Para quién
@@ -36,9 +37,16 @@ select titulo, slug, es_premium, publicada from public.guides where slug = '12-c
 -- Probado el 2 dic en la cuenta de Sergio (plan Pro): nueve chats y una carpeta de Drive de prueba, todo borrado o en la
 -- papelera. El resumen de audio (ficha 6) no salió y la ficha lo dice; la infografía (ficha 12) no se vio porque no se
 -- dio permiso de vista previa. La ficha 11 pasa a "Genera videos cortos con Gemini Omni" (antes "con Veo").
--- Subida sin usar: contenido/1796243171000 (la primera de la ejecución, con el título viejo de la ficha 11).
+-- La revisión cambió "Para quién es" para apoyarlo en la tabla de planes de la ayuda de Google (qué funciona sin plan:
+-- de las 12, solo los videos piden plan de pago); corrigió la animación de Aprendizaje guiado (el botón de la caja dice
+-- Aprender); completó la ficha 3 con el camino del básico (Crear > Crear de forma manual, sus tres campos y qué debes
+-- ver); devolvió el paso 3 de Deep Research a lo que se puede hacer con el informe; sumó la página de ayuda de los
+-- cuestionarios, que no se había leído; quitó "por mensaje" de los límites de video y audio, que la ayuda no dice; puso
+-- las edades de imágenes (13 para generar, 18 para generar y editar); y dejó las tres opciones del aviso de vista previa
+-- de la infografía.
+-- Subidas sin usar: contenido/1796243171000 y 1796243415000 (las dos de la ejecución, antes de la revisión).
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796243415000_12-cosas-minimas-gemini.html',
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796255051000_12-cosas-minimas-gemini.html',
     descripcion = 'Abres Gemini, preguntas algo, lees y cierras. Eso es usarlo como buscador. Estas son las 12 cosas mínimas que ya deberías estar haciendo con él, cada una con dónde está hoy, cómo se hace en 3 pasos, un prompt listo para copiar y qué debes ver al probarla.'
 where id = '868dd8d2-db92-48ce-8519-4aeb68caa631';
 
