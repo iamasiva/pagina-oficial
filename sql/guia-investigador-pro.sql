@@ -2,7 +2,7 @@
 -- Fila 34e1b9e0-f218-4b85-a50e-d6a66141fa71, slug investigador-pro.
 
 -- 2 dic 2026 · Plan 15 A (ejecutó Claude Opus 5.5): la gema pasa a skill de Gemini, misma fila y mismo slug.
--- SIN APLICAR. La fila sigue apuntando a la versión del 7 ago hasta que pase la revisión.
+-- APLICADA el 3 dic 2026 por la API REST, después de la revisión (revisó Claude Opus 5.5; sin cambios en la revisión). La fila sigue apuntando a la versión del 7 ago hasta que pase la revisión.
 -- Por qué: Google convirtió las Gems en skills (Habilidades); desde el 17 nov 2026 no se pueden crear ni usar
 -- y el 17 dic 2026 se quitan. La guía vieja mandaba a crear una gema con Deep Research como herramienta predeterminada.
 -- Qué cambia: suma "Al terminar", "Para esta guía necesitas" (básico de skills, cuenta personal, 18 años, computador,
