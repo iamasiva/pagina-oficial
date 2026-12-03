@@ -36,11 +36,14 @@ select titulo, slug, es_premium, publicada from public.guides where slug = '50-m
 -- en lo que el lector puede comprobar (PREPARACION.md); completa la animación con las filas que le faltaban de la ventana;
 -- y dice que la prueba se corrió con Claude Code sin abrir la ventana de la app y con los permisos aprobados de antemano,
 -- así que los avisos de permiso salen de la documentación.
+-- Después de la revisión se miró Antigravity y la app de ChatGPT en pantalla (solo el inicio, sin correr los bloques): en
+-- Antigravity, New Project está dentro del ícono de la carpeta con un + junto a Projects y el último botón dice Next, no
+-- Create; en ChatGPT, Codex se elige en el selector que dice ChatGPT, arriba a la izquierda. La guía lo dice así.
 -- Videos de la prueba en contenido/motion/prueba-2dic-* (cuatro videos y sus imágenes, con nombre nuevo).
 -- Subidas sin usar: contenido/1796258200000 (antes de ajustar el tamaño del video vertical), contenido/1796258572000
--- (la versión de la ejecución, antes de la revisión) y contenido/1796260703000 (la revisión antes de su última aclaración).
+-- (la versión de la ejecución, antes de la revisión) contenido/1796260703000 (la revisión antes de su última aclaración) y contenido/1796260950000 (antes de mirar las apps).
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796260950000_50-motion-graphics.html',
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796262871000_50-motion-graphics.html',
     descripcion = 'Los motion graphics que ves en los videos de IA MASIVA se hacen con código, pero sin programar: se los pides a Antigravity, Claude Code o Codex. Esta biblioteca trae 50 animaciones listas para ver, sin audio, cada una con su video de referencia, su carpeta editable y el prompt que se arma con tu contenido, más la preparación paso a paso desde el chat, con lo que debes ver en cada bloque y lo que salió al probarla con Claude Code. Eliges un diseño, adjuntas tu información y la IA lo adapta a tu historia. La biblioteca es gratis; de las apps, Antigravity tiene plan sin costo, Codex se puede probar con el plan gratis de ChatGPT y Claude Code pide plan de pago.'
 where id = '2a83b461-eca8-4679-87df-f2286906b392';
 
