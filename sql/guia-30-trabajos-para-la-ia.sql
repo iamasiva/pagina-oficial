@@ -2,7 +2,9 @@
 -- Fila 8f6330b9-1bb7-47e9-b119-cf6a3ce343e1, slug 30-trabajos-para-la-ia.
 
 -- 2 dic 2026 · Plan 13 (ejecutó Claude Opus 5.5): versión actualizada de la guía, misma fila y mismo slug.
--- SIN APLICAR. Se aplica en la revisión, por la API REST, después de aprobarla.
+-- APLICADA el 2 dic 2026 por la API REST, después de la revisión (revisó Claude Opus 5.5).
+-- La revisión corrigió que el límite de "una vez al día en una franja general" y de 10 programaciones activas es
+-- para quien no tiene plan o tiene Google AI Plus, no solo sin plan (ayuda 17094710).
 -- Qué cambia frente a la versión del 3 sep: Gemini Spark pasa a llamarse como hoy, el modo Tarea de Gemini, y ChatGPT
 -- Work Cloud pasa a Work. Suma "Al terminar", "Para esta guía necesitas" (qué pide cada herramienta según su ayuda:
 -- cuenta, países, plan y límites) y "Tu primer trabajo": el caso 06 con los corchetes llenos, paso a paso en Gemini y
@@ -11,9 +13,9 @@
 -- la marca "Ya lo dejé corriendo". La tabla que compara se rehízo con la ayuda oficial, la sección de seguridad suma lo
 -- que advierten Google y OpenAI y cómo apagar todo, y copiar gana su respaldo. Los 30 prompts y el constructor no cambian.
 -- Subidas sin usar: contenido/1796265366000, contenido/1796265671000 y contenido/1796265722000 (versiones de la
--- ejecución antes de sus últimos ajustes).
+-- ejecución antes de sus últimos ajustes) y contenido/1796265821000 (la versión de la ejecución, antes de la revisión).
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796265821000_30-trabajos-para-la-ia.html',
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796266313000_30-trabajos-para-la-ia.html',
     descripcion = 'Le preguntas cosas a la IA todo el día, pero el trabajo sigue siendo tuyo. Esta guía trae 30 trabajos completos para delegarle a Gemini, en su modo Tarea (antes Spark), y a ChatGPT Work, cada uno con su prompt listo, más los 7 criterios para decidir qué delegar. Empiezas dejando tu primer trabajo corriendo, paso a paso, y aprendes a pausarlo y borrarlo. Las tareas de Gemini funcionan sin plan de pago; Work en la web pide un plan de pago de ChatGPT.'
 where id = '8f6330b9-1bb7-47e9-b119-cf6a3ce343e1';
 
