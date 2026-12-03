@@ -15,3 +15,27 @@ select titulo, slug, es_premium, publicada from public.guides where slug = '50-m
 
 -- El día del video:
 -- update public.guides set publicada = true where slug = '50-motion-graphics';
+
+
+-- 2 dic 2026 · Plan 12 (ejecutó Claude Fable 5.2): versión actualizada de la guía, misma fila y mismo slug.
+-- Fila 2a83b461-eca8-4679-87df-f2286906b392. SIN APLICAR: queda para después de la revisión.
+-- Qué cambia: los 50 diseños, sus archivos y los tres bloques de preparación siguen iguales. Suma "Al terminar",
+-- "Para esta guía necesitas" (computador, una app con agente y cuánto pide cada una según su documentación, espacio),
+-- "Qué debes ver" y "Si no lo ves" después de cada bloque, con lo que salió al correr el camino de Claude Code de verdad
+-- (los tres bloques, un diseño por el camino del video y otro por el de la carpeta, y un ajuste), la sección "Lo probamos"
+-- con los videos que salieron, ayuda para elegir entre el video y la carpeta, qué debes ver en tu app después de copiar
+-- el prompt, una animación de cómo se usa un diseño, la memoria de la herramienta elegida (llave im_motion50; lee im_app)
+-- y la fecha de la prueba en el pie. Codex pasa a decirse como está hoy: dentro de la app de ChatGPT. Copiar gana su
+-- respaldo. Los caminos de Codex y Antigravity no se corrieron: salen de su documentación y la guía lo dice.
+-- Videos de la prueba en contenido/motion/prueba-2dic-* (cuatro videos y sus imágenes, con nombre nuevo).
+-- Subida sin usar: contenido/1796258200000 (antes de ajustar el tamaño del video vertical).
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796258572000_50-motion-graphics.html',
+    descripcion = 'Los motion graphics que ves en los videos de IA MASIVA se hacen con código, pero sin programar: se los pides a Antigravity, Claude Code o Codex. Esta biblioteca trae 50 animaciones listas para ver, sin audio, cada una con su video de referencia, su carpeta editable y el prompt que se arma con tu contenido, más la preparación paso a paso desde el chat, con lo que debes ver en cada bloque y una prueba real de punta a punta. Eliges un diseño, adjuntas tu información y la IA lo adapta a tu historia. La biblioteca es gratis; de las apps, Antigravity y Codex tienen plan sin costo y Claude Code pide plan de pago.'
+where id = '2a83b461-eca8-4679-87df-f2286906b392';
+
+-- Camino de vuelta (vuelve a la versión que estaba en vivo antes del plan 12):
+-- update public.guides
+-- set contenido_url = 'https://api.iamasiva.co/storage/v1/object/public/contenido/1792710240000_50-motion-graphics.html',
+--     descripcion = 'Los motion graphics que ves en los videos de IA MASIVA se hacen con código, pero sin programar: se los pides a Antigravity, Claude Code o Codex. Esta biblioteca trae 50 animaciones listas para ver, sin audio, cada una con su video de referencia, su carpeta editable y el prompt que se arma con tu contenido, más la preparación paso a paso de tu herramienta desde el chat. Eliges un diseño, adjuntas tu información y la IA lo adapta a tu historia. Gratis.'
+-- where id = '2a83b461-eca8-4679-87df-f2286906b392';
