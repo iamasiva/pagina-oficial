@@ -11,8 +11,13 @@
 -- por campo) con una animación cada uno, "Si ya tenías la gema", cómo llamarla con @ y "Qué debes ver" con la prueba.
 -- El archivo de Sergio pasa tal cual salvo tres líneas del encabezado (language, version y brand) y ahora baja como SKILL.md.
 -- Cambian el título y la descripción del catálogo, porque ya no es una gema.
+-- 4 dic 2026 (aplicado por la API REST): con las grabaciones de Sergio, subir el SKILL.md se ve de punta a punta (Sube archivos
+-- adicionales, Subir, la hoja ya llena, Crear, Se creó la habilidad) y las dos animaciones terminan así, sin partes en gris;
+-- Deep Research se suma a mano con + > Más herramientas (Sergio lo probó); entrar por Configuración > Gems > Ver habilidades si
+-- todavía salen las Gems; cómo quitarla (Desinstalar o Borrar); la checklist ya no dice 58 puntos. El SKILL.md no cambia.
+-- Versión anterior: contenido/1796270016000.
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796270016000_investigador-pro.html',
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796402413000_investigador-pro.html',
     titulo = 'Investigador Pro, skill de Gemini',
     descripcion = 'Gemini busca rápido, pero no necesariamente busca bien, y con fuentes flojas cualquier investigación se cae. Esta skill de Gemini (antes gema) le pone método: criterio para elegir fuentes y verificación de lo que encuentra. Con el archivo listo para subirla.'
 where id = '34e1b9e0-f218-4b85-a50e-d6a66141fa71';
