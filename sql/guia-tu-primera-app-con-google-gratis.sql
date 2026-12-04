@@ -14,3 +14,16 @@ select titulo, slug, es_premium, publicada from public.guides where slug = 'tu-p
 
 -- El día del video:
 -- update public.guides set publicada = true where slug = 'tu-primera-app-con-google-gratis';
+
+-- 4 dic 2026 · Plan 16 (ejecutó Claude Opus 5.5). SIN APLICAR: la fila sigue en 1791502383000 hasta la revisión.
+-- El camino del lector se corrió de punta a punta en la cuenta de Sergio (hoja, Apps Script, Antigravity, publicar, permiso,
+-- la app abierta sin sesión, versión nueva). El prompt suma una sola regla (@OnlyCurrentDoc): el permiso queda solo
+-- sobre la hoja y no sale la pantalla roja. Nombres de hoy, "Para esta guía necesitas", Antigravity como se ve hoy,
+-- foto real de la app, cinco animaciones y límites corregidos. La descripción del catálogo no cambia.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796412512000_tu-primera-app-con-google-gratis.html'
+where id = '5da73d14-6877-4a19-b505-8f7e2b4bd31d';
+
+-- Camino de vuelta:
+-- update public.guides set contenido_url = 'https://api.iamasiva.co/storage/v1/object/public/contenido/1791502383000_tu-primera-app-con-google-gratis.html'
+-- where id = '5da73d14-6877-4a19-b505-8f7e2b4bd31d';
