@@ -13,8 +13,10 @@
 -- el prompt y la imagen que salieron en la prueba, y "Si quieres quitarla".
 -- Las instrucciones de Sergio pasan byte a byte; el SKILL.md suma name (constructor-nano-banana) y una descripción nueva.
 -- Cambian el título y la descripción del catálogo, porque ya no es una gema.
+-- Revisión del 4 dic 2026 (Fable 5.2, aplicada por la API REST): "Si ya tenías la gema" mandaba a "Más > Desactivar" (de la ayuda);
+-- el menú real grabado por Sergio trae Desinstalar y Borrar, y la guía dice eso. Versión anterior: contenido/1796404725000.
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796404725000_nano-banana.html',
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796405769000_nano-banana.html',
     titulo = 'Prompts para Nano Banana, skill de Gemini',
     descripcion = 'La diferencia entre una imagen mediocre y una excelente casi siempre está en el prompt. Esta skill de Gemini (antes gema) se especializa en construirlos, entrenada con mil que ya funcionaron. Tú describes la idea y ella arma la instrucción. Con el archivo listo para subirla.'
 where id = 'ca493426-4e35-4c76-97fa-8620164312df';

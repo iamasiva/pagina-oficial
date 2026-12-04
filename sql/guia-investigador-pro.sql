@@ -16,8 +16,10 @@
 -- Deep Research se suma a mano con + > Más herramientas (Sergio lo probó); entrar por Configuración > Gems > Ver habilidades si
 -- todavía salen las Gems; cómo quitarla (Desinstalar o Borrar); la checklist ya no dice 58 puntos. El SKILL.md no cambia.
 -- Versión anterior: contenido/1796270016000.
+-- Revisión del 4 dic 2026 (Fable 5.2, aplicada por la API REST): "Si ya tenías la gema" mandaba a "Más > Desactivar" (de la ayuda);
+-- el menú real grabado por Sergio trae Desinstalar y Borrar, y la guía dice eso. Versión anterior: contenido/1796402413000.
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796402413000_investigador-pro.html',
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796405765000_investigador-pro.html',
     titulo = 'Investigador Pro, skill de Gemini',
     descripcion = 'Gemini busca rápido, pero no necesariamente busca bien, y con fuentes flojas cualquier investigación se cae. Esta skill de Gemini (antes gema) le pone método: criterio para elegir fuentes y verificación de lo que encuentra. Con el archivo listo para subirla.'
 where id = '34e1b9e0-f218-4b85-a50e-d6a66141fa71';
