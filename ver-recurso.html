@@ -88,8 +88,13 @@
         '<scr' + 'ipt>(function(){function c(t){return new Promise(function(res,rej){try{' +
         'var a=document.createElement("textarea");a.value=t==null?"":String(t);' +
         'a.setAttribute("readonly","");a.style.position="fixed";a.style.top="-1000px";a.style.opacity="0";' +
-        '(document.body||document.documentElement).appendChild(a);a.focus();a.select();' +
-        'a.setSelectionRange(0,a.value.length);var ok=document.execCommand("copy");a.remove();' +
+        // Con una ventana <dialog> abierta como modal, todo lo que está fuera queda
+        // bloqueado: la caja va dentro de la ventana, y si no recibe el foco no se
+        // da por copiado (así la guía muestra su texto para copiar a mano).
+        'var h=null;try{h=document.querySelector("dialog:modal");}catch(e){}' +
+        'if(!h){var ds=document.querySelectorAll("dialog[open]");h=ds.length?ds[ds.length-1]:null;}' +
+        '(h||document.body||document.documentElement).appendChild(a);a.focus({preventScroll:true});a.select();' +
+        'a.setSelectionRange(0,a.value.length);var ok=document.activeElement===a&&document.execCommand("copy");a.remove();' +
         'ok?res():rej(new Error("copy-failed"));}catch(e){rej(e);}});}' +
         'var s={writeText:c,readText:function(){return Promise.reject(new Error("no-read"));}};' +
         'try{Object.defineProperty(navigator,"clipboard",{value:s,configurable:true});}' +
