@@ -46,8 +46,11 @@ select titulo, slug, es_premium, publicada from public.guides where slug = '50-m
 -- la ventana del diseño; antes empezaban en "#" y el primer clic no descargaba. Versión anterior: contenido/1796262871000.
 -- Y al tocarlos el mismo botón avisa "Descargando el video…" y luego "Listo, revisa tus descargas" (el aviso flotante de la
 -- página queda debajo de la ventana abierta). Subida intermedia sin el aviso: contenido/1796400314000.
+-- Y con las grabaciones de Sergio del mismo día: Antigravity (selector Local Permissions, venía en Turbo; 10 min, MP4 en output)
+-- y ChatGPT en modo Work (Nuevo proyecto con carpeta, ¿Confiar en esta carpeta?; 9 min, MP4 con código en Python), los dos por el
+-- camino del video sin los bloques de preparación. Versión con solo el aviso: contenido/1796400529000.
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796400529000_50-motion-graphics.html',
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796403997000_50-motion-graphics.html',
     descripcion = 'Los motion graphics que ves en los videos de IA MASIVA se hacen con código, pero sin programar: se los pides a Antigravity, Claude Code o Codex. Esta biblioteca trae 50 animaciones listas para ver, sin audio, cada una con su video de referencia, su carpeta editable y el prompt que se arma con tu contenido, más la preparación paso a paso desde el chat, con lo que debes ver en cada bloque y lo que salió al probarla con Claude Code. Eliges un diseño, adjuntas tu información y la IA lo adapta a tu historia. La biblioteca es gratis; de las apps, Antigravity tiene plan sin costo, Codex se puede probar con el plan gratis de ChatGPT y Claude Code pide plan de pago.'
 where id = '2a83b461-eca8-4679-87df-f2286906b392';
 
