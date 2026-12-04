@@ -15,13 +15,18 @@ select titulo, slug, es_premium, publicada from public.guides where slug = 'tu-p
 -- El día del video:
 -- update public.guides set publicada = true where slug = 'tu-primera-app-con-google-gratis';
 
--- 4 dic 2026 · Plan 16 (ejecutó Claude Opus 5.5). SIN APLICAR: la fila sigue en 1791502383000 hasta la revisión.
+-- 4 dic 2026 · Plan 16 (ejecutó Claude Opus 5.5, revisó Claude Fable 5.2). APLICADA el 4 dic 2026 por la API REST.
 -- El camino del lector se corrió de punta a punta en la cuenta de Sergio (hoja, Apps Script, Antigravity, publicar, permiso,
 -- la app abierta sin sesión, versión nueva). El prompt suma una sola regla (@OnlyCurrentDoc): el permiso queda solo
 -- sobre la hoja y no sale la pantalla roja. Nombres de hoy, "Para esta guía necesitas", Antigravity como se ve hoy,
 -- foto real de la app, cinco animaciones y límites corregidos. La descripción del catálogo no cambia.
+-- La revisión sumó ocho arreglos (parche-revision.py): el rótulo Local Checkout del paso 6, un "Si no lo ves" en el paso 7
+-- (si Antigravity guarda los archivos en vez de mostrarlos), elegir la cuenta en el paso 10, "menos de diez segundos",
+-- "por usuario" en los límites, una pausa en la animación del celular, el aviso "Ya lo marcaste" que se veía siempre
+-- y el rótulo "Si no lo ves", que no se leía sobre la tarjeta clara.
+-- La subida de la ejecución (1796412512000) quedó en Storage sin usar.
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796412512000_tu-primera-app-con-google-gratis.html'
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796413718000_tu-primera-app-con-google-gratis.html'
 where id = '5da73d14-6877-4a19-b505-8f7e2b4bd31d';
 
 -- Camino de vuelta:
