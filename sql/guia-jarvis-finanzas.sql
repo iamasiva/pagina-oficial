@@ -29,3 +29,10 @@ set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/
 where id = '4cda7653-3b00-4fe9-81ed-53e2ebb20528';
 -- Para volver a la versión anterior:
 -- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1788358336000_jarvis-finanzas-google.html', descripcion = 'Deja de anotar gastos a mano: esta guía te monta un dashboard que Gemini arma en tu propio Sheets y a Jarvis, un asistente al que le escribes "uber 23.000" desde el celular y lo registra solo. Gratis, sin apps de pago y sin escribir código.' where id = '4cda7653-3b00-4fe9-81ed-53e2ebb20528';
+
+-- 4 dic 2026 (aplicado por la API REST). Parte 6: poner a Jarvis en la pantalla de inicio dice lo que sale en cada teléfono
+-- (iPhone: Compartir, Agregar a Inicio, nombre, Agregar; Android: tres puntos, Agregar a la pantalla principal, Crear acceso directo, Agregar).
+-- Sale de dos videos de YouTube que mandó Sergio (Safari en iPhone y Chrome en Android). Versión anterior: contenido/1796225308000.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796402615000_jarvis-finanzas-google.html'
+where slug = 'jarvis-finanzas-google';

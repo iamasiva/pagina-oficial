@@ -33,3 +33,9 @@ where slug = 'sheets-y-apps-script-desde-cero';
 update public.guides
 set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796219566000_sheets-y-apps-script-desde-cero.html'
 where slug = 'sheets-y-apps-script-desde-cero';
+
+-- 4 dic 2026 (aplicado por la API REST; la fila sigue despublicada). Paso 6: cómo poner la app en la pantalla de inicio del iPhone y de Android.
+-- Sale de dos videos de YouTube que mandó Sergio (Safari en iPhone y Chrome en Android). Versión anterior: contenido/1796219566000.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796402618000_sheets-y-apps-script-desde-cero.html'
+where slug = 'sheets-y-apps-script-desde-cero';
