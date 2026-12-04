@@ -21,8 +21,16 @@ select titulo, slug, es_premium, publicada from public.guides where slug = 'tu-a
 
 -- 4 dic 2026 (aplicado por la API REST; la fila sigue despublicada). En Antigravity el último botón al crear el proyecto es
 -- Next, no Create (visto en la app el 2 dic y en la grabación de Sergio del 4 dic): texto y animación corregidos.
--- Falta el camino de ChatGPT: la app de Sergio ya muestra Chat | Work arriba al centro; queda por confirmar si Codex
--- sigue en el selector de arriba a la izquierda. Versión anterior: contenido/1795876663000.
+-- Versión anterior: contenido/1795876663000.
 update public.guides
 set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796404108000_tu-app-para-crear-con-ia.html'
+where slug = 'tu-app-para-crear-con-ia';
+
+-- 4 dic 2026, después (aplicado por la API REST). Con la grabación del selector de Sergio: Codex se describe «Crea, depura y lanza»
+-- y abre «¿Qué quieres que creemos?» con Esta computadora y Seleccionar proyecto; al crear el proyecto puede salir
+-- «¿Confiar en esta carpeta?». Antigravity y ChatGPT ya se vieron en pantalla, así que la guía se ENCENDIÓ (publicada = true),
+-- como pidió Sergio ("lo que vaya quedando lo vas encendiendo").
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796405239000_tu-app-para-crear-con-ia.html',
+    publicada = true
 where slug = 'tu-app-para-crear-con-ia';

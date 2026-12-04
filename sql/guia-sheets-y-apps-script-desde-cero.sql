@@ -39,3 +39,6 @@ where slug = 'sheets-y-apps-script-desde-cero';
 update public.guides
 set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796402618000_sheets-y-apps-script-desde-cero.html'
 where slug = 'sheets-y-apps-script-desde-cero';
+
+-- 4 dic 2026: ENCENDIDA en el catálogo por la API REST, como pidió Sergio ("lo que vaya quedando lo vas encendiendo").
+update public.guides set publicada = true where slug = 'sheets-y-apps-script-desde-cero';

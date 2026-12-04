@@ -34,3 +34,6 @@ update public.guides
 set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796402081000_tu-primera-clave-de-api.html'
 where slug = 'tu-primera-clave-de-api';
 -- Para volver a la del 2 dic: contenido/1796220695000_tu-primera-clave-de-api.html
+
+-- 4 dic 2026: ENCENDIDA en el catálogo por la API REST, como pidió Sergio ("lo que vaya quedando lo vas encendiendo").
+update public.guides set publicada = true where slug = 'tu-primera-clave-de-api';
