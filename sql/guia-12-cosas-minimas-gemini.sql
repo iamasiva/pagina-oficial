@@ -45,8 +45,11 @@ select titulo, slug, es_premium, publicada from public.guides where slug = '12-c
 -- las edades de imágenes (13 para generar, 18 para generar y editar); y dejó las tres opciones del aviso de vista previa
 -- de la infografía.
 -- Subidas sin usar: contenido/1796243171000 y 1796243415000 (las dos de la ejecución, antes de la revisión).
+-- 4 dic 2026 (aplicado por la API REST): fichas 2 y 12 con las grabaciones de Sergio. Ficha 2: el prompt dice @Calendario de Google
+-- (así se llama en la lista); qué responde Gmail; el calendario pide confirmación con una tarjeta antes de crear el evento;
+-- hacerlo en el mismo chat. Ficha 12: la infografía sí se vio (texto pegado, sin aviso de permiso). Versión anterior: contenido/1796255051000.
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796255051000_12-cosas-minimas-gemini.html',
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796402036000_12-cosas-minimas-gemini.html',
     descripcion = 'Abres Gemini, preguntas algo, lees y cierras. Eso es usarlo como buscador. Estas son las 12 cosas mínimas que ya deberías estar haciendo con él, cada una con dónde está hoy, cómo se hace en 3 pasos, un prompt listo para copiar y qué debes ver al probarla.'
 where id = '868dd8d2-db92-48ce-8519-4aeb68caa631';
 
