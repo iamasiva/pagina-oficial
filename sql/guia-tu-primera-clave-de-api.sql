@@ -27,3 +27,10 @@ set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/
 where slug = 'tu-primera-clave-de-api';
 -- Para volver a la versión de la ejecución:
 -- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796219566000_tu-primera-clave-de-api.html' where slug = 'tu-primera-clave-de-api';
+
+-- 4 dic 2026 (aplicado por REST; la fila sigue despublicada). Sergio grabó el paso de copiar en Groq: al tocar Copy el
+-- botón cambia a "✓ Copy". La guía lo dice. El resto (Verifying, Submit, Done, Revoke Key, API Key Revoked) ya coincidía.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796402081000_tu-primera-clave-de-api.html'
+where slug = 'tu-primera-clave-de-api';
+-- Para volver a la del 2 dic: contenido/1796220695000_tu-primera-clave-de-api.html
