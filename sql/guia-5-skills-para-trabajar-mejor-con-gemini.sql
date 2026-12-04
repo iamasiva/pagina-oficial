@@ -5,15 +5,20 @@
 --   portada_url   = 'https://api.iamasiva.co/storage/v1/object/public/portadas/1792275387063_ik2qdw7qsuj.png'
 --   categorias    = {Gemini,Presentaciones,PRODUCTIVIDAD}
 
--- 4 dic 2026 · Plan 17 (ejecutó Claude Opus 5.5). SIN APLICAR: la fila sigue en 1792275392266 hasta la revisión.
+-- 4 dic 2026 · Plan 17 (ejecutó Claude Opus 5.5, revisó Claude Fable 5.2). APLICADA el 4 dic 2026 por la API REST.
 -- Las cinco skills y la de las cinco juntas se subieron a Gemini (copias de prueba, borradas al final) y se usaron
--- con el ejemplo de la guía. El segundo SKILL.md que baja Chrome se llama "SKILL (1).md" y Gemini lo acepta, pero
--- otros nombres no ("Uno de los archivos subidos debe ser un archivo SKILL.md"): cada botón baja ahora un .zip con
--- su nombre, armado en el navegador con el SKILL.md del equipo intacto (comprobado byte a byte), y ese .zip se subió
--- a Gemini y funcionó. Pasos de subir y llamar con @ con los nombres de hoy, qué debes ver en cada skill, cómo
--- quitarla, autores y licencia, cuatro animaciones. La descripción del catálogo no cambia.
+-- con el ejemplo de la guía. Gemini solo acepta un archivo llamado SKILL.md (o el "SKILL (1).md" de Chrome): por eso
+-- cada botón baja un .zip con su nombre, armado en el navegador con el SKILL.md del equipo intacto (comprobado byte
+-- a byte). Pasos de subir y llamar con @ con los nombres de hoy, qué debes ver en cada skill, cómo quitarla, autores
+-- y licencia, cuatro animaciones. La descripción del catálogo no cambia.
+-- La revisión cambió el .zip: ahora lleva el SKILL.md dentro de una carpeta con el nombre de la skill. Con el archivo
+-- suelto, Safari en Mac lo abría solo y dejaba "SKILL.md" y luego "SKILL 2.md", que Gemini rechaza; con la carpeta
+-- deja una carpeta por skill, y Gemini acepta ese .zip igual (las dos cosas probadas). También: la nota de Safari,
+-- la ventana "Sube archivos adicionales", la cuenta personal (ayuda 18560919), la tarjeta que aún decía HTML, el
+-- aviso para quien llega desde el celular y cinco frases que no salían de lo visto.
+-- La subida de la ejecución (1796416977000) quedó en Storage sin usar.
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796416977000_5-skills-para-trabajar-mejor-con-gemini.html'
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796418709000_5-skills-para-trabajar-mejor-con-gemini.html'
 where id = '34c2bcf8-97df-4e43-98c2-d39edf5cb41e';
 
 -- Camino de vuelta:
