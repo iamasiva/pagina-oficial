@@ -34,3 +34,9 @@ update public.guides
 set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796405239000_tu-app-para-crear-con-ia.html',
     publicada = true
 where slug = 'tu-app-para-crear-con-ia';
+
+-- 4 dic 2026, tarde (aplicado por la API REST). En Antigravity, New Project abrió directo la ventana de carpetas del computador,
+-- sin la ventana de Add Folder y Next. La guía suma un recuadro "Si no ves Add Folder" para ese caso.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796413963000_tu-app-para-crear-con-ia.html'
+where slug = 'tu-app-para-crear-con-ia';

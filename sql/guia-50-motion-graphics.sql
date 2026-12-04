@@ -51,8 +51,10 @@ select titulo, slug, es_premium, publicada from public.guides where slug = '50-m
 -- camino del video sin los bloques de preparación. Versión con solo el aviso: contenido/1796400529000.
 -- Después, con la grabación del selector: Codex sigue en el selector de arriba a la izquierda («Crea, depura y lanza»);
 -- la guía lo nombra. Versión anterior: contenido/1796403997000.
+-- 4 dic 2026, tarde (aplicado por la API REST): en Antigravity, New Project abrió directo la ventana de carpetas, sin Add Folder ni Next.
+-- La guía cubre los dos casos. Versión anterior: contenido/1796405236000.
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796405236000_50-motion-graphics.html',
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796413959000_50-motion-graphics.html',
     descripcion = 'Los motion graphics que ves en los videos de IA MASIVA se hacen con código, pero sin programar: se los pides a Antigravity, Claude Code o Codex. Esta biblioteca trae 50 animaciones listas para ver, sin audio, cada una con su video de referencia, su carpeta editable y el prompt que se arma con tu contenido, más la preparación paso a paso desde el chat, con lo que debes ver en cada bloque y lo que salió al probarla con Claude Code. Eliges un diseño, adjuntas tu información y la IA lo adapta a tu historia. La biblioteca es gratis; de las apps, Antigravity tiene plan sin costo, Codex se puede probar con el plan gratis de ChatGPT y Claude Code pide plan de pago.'
 where id = '2a83b461-eca8-4679-87df-f2286906b392';
 
