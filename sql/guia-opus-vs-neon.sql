@@ -1,0 +1,21 @@
+-- Guía 86 "Opus vs Neon: edita videos, crea motion graphics y páginas animadas con IA" (video OPUS o NEON, 5 dic 2026).
+-- Fila NUEVA. Aplicada por REST el 4 dic 2026 (id 27736d86-c164-4ae2-9138-0608de54ab28), con la autorización de Sergio del 28 nov.
+-- Este archivo queda como registro de lo aplicado.
+-- Entra despublicada: /r/opus-vs-neon y ver-recurso.html?r=opus-vs-neon funcionan por link directo,
+-- pero no sale en el catálogo hasta encenderla.
+-- Archivos de apoyo en Storage: contenido/opus-vs-neon/1796426736000_* (resultados de Opus y Neon, pósters,
+-- REGLAS.md, datos-oms.md, brief-cafe.md, referencia-diseno.png). Portada provisional tipográfica.
+insert into public.guides (titulo, descripcion, precio, es_gratis, es_premium, publicada, categorias, contenido_url, portada_url, slug)
+values ('Opus vs Neon: edita videos, crea motion graphics y páginas animadas con IA',
+  '¿Editar te roba horas? Aprende a que la IA edite tus videos desde las tomas crudas, cree motion graphics con voz y arme páginas animadas, con Claude, Codex o Antigravity, lo que instalar y ejercicios para practicar.',
+  0, true, false, false,
+  '{"Video y animación","Creación de contenido","Claude","Gemini"}',
+  'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796428047000_opus-vs-neon.html',
+  'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/portadas/1796428047000_opus-vs-neon.jpg',
+  'opus-vs-neon');
+
+-- Verificación
+select titulo, slug, es_premium, publicada from public.guides where slug = 'opus-vs-neon';
+
+-- Para encenderla en el catálogo:
+-- update public.guides set publicada = true where slug = 'opus-vs-neon';
