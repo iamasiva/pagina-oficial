@@ -14,3 +14,19 @@ select titulo, slug, es_premium, publicada from public.guides where slug = 'gemi
 
 -- El día del video:
 -- update public.guides set publicada = true where slug = 'gemini-4-argon';
+
+-- 4 dic 2026 · Plan 18 (ejecutó Claude Opus 5.5). SIN APLICAR: la fila sigue en 1791984719000 hasta la revisión.
+-- Argon ya no aparece en el selector de la app (Hydrogen, Neon y Carbon) y la API lo retira el 15 dic 2026. Sergio decidió
+-- el 4 dic renombrarla con el mismo slug: "Gemini 4: qué modelo elegir y cómo aprovecharlo". Selector de hoy, fechas nuevas
+-- con fuentes, botones en español, Tarea, Canvas, Descubre y Conectores como se ven hoy, "Qué debes ver" de cada prueba,
+-- tres animaciones. Las plantillas y el generador de Sergio no cambian (los campos guardados siguen).
+update public.guides
+set titulo = 'Gemini 4: qué modelo elegir y cómo aprovecharlo',
+    descripcion = 'Google cambió los modelos de Gemini en dos meses: salió Argon, después Hydrogen, Neon y Carbon, y la mayoría sigue usándolo como un chat más, sin saber cuál tiene ni tocar lo nuevo: encargos que trabaja solo mientras haces otra cosa, imágenes que se convierten en apps, skills y conexiones con otras aplicaciones. Esta guía te muestra qué modelo tienes hoy y para qué sirve cada opción, qué cambió con fechas y fuentes, y te deja 7 técnicas probadas con plantillas listas para copiar y un generador de encargos para el modo Tarea. Gratis y sin programar.',
+    contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796422330000_gemini-4-argon.html'
+where id = 'e6481e6e-28b4-4bfb-9a64-a1c6e53de2ec';
+
+-- Camino de vuelta:
+-- update public.guides set titulo = 'Gemini 4 Argon: todo lo que debes saber para aprovecharlo',
+--   contenido_url = 'https://api.iamasiva.co/storage/v1/object/public/contenido/1791984719000_gemini-4-argon.html'
+-- where id = 'e6481e6e-28b4-4bfb-9a64-a1c6e53de2ec';  -- y la descripción del insert de arriba
