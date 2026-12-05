@@ -34,6 +34,12 @@ update public.guides set
   contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796483043000_opus-vs-neon.html'
 where slug = 'opus-vs-neon';
 
+-- 5 dic 2026 (aplicado por REST): en la parte 1, antes de "Arma tu pedido", el paso
+-- "Súbele tus referencias de estilo" con su propio mensaje de edición.
+update public.guides set
+  contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796483260000_opus-vs-neon.html'
+where slug = 'opus-vs-neon';
+
 -- Verificación
 select titulo, slug, es_premium, publicada from public.guides where slug = 'opus-vs-neon';
 
