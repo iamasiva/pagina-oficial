@@ -32,3 +32,14 @@ where id = '5da73d14-6877-4a19-b505-8f7e2b4bd31d';
 -- Camino de vuelta:
 -- update public.guides set contenido_url = 'https://api.iamasiva.co/storage/v1/object/public/contenido/1791502383000_tu-primera-app-con-google-gratis.html'
 -- where id = '5da73d14-6877-4a19-b505-8f7e2b4bd31d';
+
+-- 5 dic 2026 · Plan 19, tanda 2 (ejecutó Claude Opus 5.5). SIN APLICAR: la fila sigue en 1796413718000 hasta la revisión.
+-- Carpeta Agua con pasos y animación (Mac y Windows), Turbo como el básico (Default), los "pídele" con texto para
+-- copiar, pasos 4, 6, 8, 9 y 10 numerados, por qué se ignoran los pasos de publicar que escribe Antigravity. El
+-- prompt de Sergio no cambia.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796497315000_tu-primera-app-con-google-gratis.html'
+where id = '5da73d14-6877-4a19-b505-8f7e2b4bd31d';
+
+-- Camino de vuelta:
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796413718000_tu-primera-app-con-google-gratis.html' where id = '5da73d14-6877-4a19-b505-8f7e2b4bd31d';

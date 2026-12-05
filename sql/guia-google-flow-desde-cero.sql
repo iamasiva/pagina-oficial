@@ -36,3 +36,13 @@ where id = '736a6a8e-3aa6-4454-8924-ffbcb9f34730';
 
 -- Camino de vuelta:
 -- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1795871376000_google-flow-desde-cero.html' where id = '736a6a8e-3aa6-4454-8924-ffbcb9f34730';
+
+-- 5 dic 2026 · Plan 19, tanda 2 (ejecutó Claude Opus 5.5). SIN APLICAR: la fila sigue en 1796489687000 hasta la revisión.
+-- La forma de la imagen ahora es un desplegable (16:9 Pantalla panorámica, 9:16 Historias, 1:1 Perfil): texto del
+-- paso 2 y animación. Lo demás de la pantalla de Flow se recorrió el 5 dic y sigue igual a la guía.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796497315000_google-flow-desde-cero.html'
+where id = '736a6a8e-3aa6-4454-8924-ffbcb9f34730';
+
+-- Camino de vuelta:
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796489687000_google-flow-desde-cero.html' where id = '736a6a8e-3aa6-4454-8924-ffbcb9f34730';
