@@ -49,9 +49,10 @@ where id = 'f6538a19-cdea-43b2-8028-ceba43616194';
 -- Camino de vuelta:
 -- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796165778000_99-codigos-google-flow.html' where id = 'f6538a19-cdea-43b2-8028-ceba43616194';
 
--- 5 dic 2026 · Plan 19, tanda 2 (ejecutó Claude Opus 5.5). SIN APLICAR: la fila sigue en 1796490828000 hasta la revisión.
+-- 5 dic 2026 · Plan 19, tanda 2 (ejecutó Claude Opus 5.5). Venía de 1796490828000.
 -- La animación del paso 1 dibuja la forma como desplegable. Probado el 5 dic: escena con punto y el código pegado
 -- después, en Imagen x1 (0 créditos), sale con el efecto.
+-- Revisó Claude Fable 5.2 el 5 dic 2026 y quedó APLICADO (fila actualizada por REST, comprobada en ver-recurso.html).
 update public.guides
 set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796497315000_99-codigos-google-flow.html'
 where id = 'f6538a19-cdea-43b2-8028-ceba43616194';

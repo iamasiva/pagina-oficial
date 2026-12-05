@@ -41,12 +41,14 @@ update public.guides
 set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796413963000_tu-app-para-crear-con-ia.html'
 where slug = 'tu-app-para-crear-con-ia';
 
--- 5 dic 2026 · Plan 19, tanda 2 (ejecutó Claude Opus 5.5). SIN APLICAR: la fila sigue en 1796413963000 hasta la revisión.
+-- 5 dic 2026 · Plan 19, tanda 2 (ejecutó Claude Opus 5.5). Venía de 1796413963000.
 -- Instalación con pasos y la animación "de la descarga a la app abierta" (Mac y Windows), cómo abrirla y volver
 -- del navegador, la carpeta con animación, el paso 5 con el permiso antes de enviar, Turbo igual que la primera
 -- app, palabras explicadas, ChatGPT con los botones de la ayuda de OpenAI, modelo de hoy en la animación.
+-- Revisó Claude Fable 5.2 el 5 dic 2026 y quedó APLICADO (fila actualizada por REST, comprobada en ver-recurso.html).
+-- Correcciones de la revisión (versión 1796499652000; la 1796497315000 de la ejecución no llegó a estar en vivo): la nota de la animación ya no dice que vimos los instaladores; salida si el Escritorio está en la nube.
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796497315000_tu-app-para-crear-con-ia.html'
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796499652000_tu-app-para-crear-con-ia.html'
 where id = '1ca00113-7bc5-4ce0-9642-ba13f6169cf9';
 
 -- Camino de vuelta:

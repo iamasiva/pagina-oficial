@@ -37,12 +37,14 @@ update public.guides
 set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796402615000_jarvis-finanzas-google.html'
 where slug = 'jarvis-finanzas-google';
 
--- 5 dic 2026 · Plan 19, tanda 2 (ejecutó Claude Opus 5.5). SIN APLICAR: la fila sigue en 1796402615000 hasta la revisión.
+-- 5 dic 2026 · Plan 19, tanda 2 (ejecutó Claude Opus 5.5). Venía de 1796402615000.
 -- El prompt es el paso 1 de la Parte 2 con ida y vuelta; cómo encontrar la línea de la clave; "Proyecto sin
 -- título" comprobado con una copia de la plantilla; Continuar en la ventana de permisos; el pie y el aviso del
 -- celular; "clave" en vez de "key".
+-- Revisó Claude Fable 5.2 el 5 dic 2026 y quedó APLICADO (fila actualizada por REST, comprobada en ver-recurso.html).
+-- Correcciones de la revisión (versión 1796499652000; la 1796497315000 de la ejecución no llegó a estar en vivo): el aviso del celular dicho para esta guía; el botón de la ventana de permisos, sin afirmar lo que no se capturó.
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796497315000_jarvis-finanzas-google.html'
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796499652000_jarvis-finanzas-google.html'
 where id = '4cda7653-3b00-4fe9-81ed-53e2ebb20528';
 
 -- Camino de vuelta:
