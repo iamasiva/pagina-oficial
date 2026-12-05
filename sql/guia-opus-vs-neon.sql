@@ -21,6 +21,12 @@ update public.guides set
   portada_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/portadas/1796479312000_opus-vs-neon.jpg'
 where slug = 'opus-vs-neon';
 
+-- 5 dic 2026 (aplicado por REST): mensajes de instalación en tono profesional
+-- (contexto, qué instalar y para qué) y Paso E "Entrena a tu IA con referencias".
+update public.guides set
+  contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796480102000_opus-vs-neon.html'
+where slug = 'opus-vs-neon';
+
 -- Verificación
 select titulo, slug, es_premium, publicada from public.guides where slug = 'opus-vs-neon';
 
