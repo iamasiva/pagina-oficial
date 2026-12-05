@@ -46,6 +46,13 @@ update public.guides set
   contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796483467000_opus-vs-neon.html'
 where slug = 'opus-vs-neon';
 
+-- 5 dic 2026 (aplicado por REST): revisión completa para que nadie se pierda. Siete
+-- animaciones nuevas (crear la carpeta, bajar y pasar archivos, conector y clave de
+-- ElevenLabs, ver la página en celular), pasos numerados y el aviso de voz por opción.
+update public.guides set
+  contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796484208000_opus-vs-neon.html'
+where slug = 'opus-vs-neon';
+
 -- Verificación
 select titulo, slug, es_premium, publicada from public.guides where slug = 'opus-vs-neon';
 
