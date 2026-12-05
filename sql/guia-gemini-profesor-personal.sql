@@ -48,12 +48,14 @@ where id = '60e98ab4-1cf0-4d18-ad98-1152044b9bd2';
 --     descripcion = 'Puedes compartirle la pantalla a Gemini, seguir el video perfecto y salir sin aprender nada, porque la IA te lo hizo todo. Esta guía enseña cómo hablarle a las cuatro formas de aprender gratis con Google, con los prompts y las frases exactas.'
 -- where id = '60e98ab4-1cf0-4d18-ad98-1152044b9bd2';
 
--- 5 dic 2026 · Plan 19, tanda 1 (ejecutó Claude Opus 5.5). SIN APLICAR: la fila sigue en 1796234254000 hasta la revisión.
+-- 5 dic 2026 · Plan 19, tanda 1 (ejecutó Claude Opus 5.5). Venía de 1796234254000.
 -- Forma 1: después de enviar, pasar a la pestaña compartida. Forma 2: cuándo van los prompts 2 y 3. Forma 3 y la
 -- app para estudiar como "Opcional, sin probar". Forma 4 probada: dónde aparece el audio y cómo se oye o se baja.
 -- Las plantillas no cambian.
+-- Revisó Claude Fable 5.2 el 5 dic 2026 y quedó APLICADO (fila actualizada por REST, comprobada en ver-recurso.html).
+-- Correcciones de la revisión (versión 1796490828000; la 1796489687000 de la ejecución no llegó a estar en vivo): el paso 7 vale también si se compartió un programa; la tarjeta 3 dice "opcional"; cómo llega la situación al celular.
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796489687000_gemini-profesor-personal.html'
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796490828000_gemini-profesor-personal.html'
 where id = '60e98ab4-1cf0-4d18-ad98-1152044b9bd2';
 
 -- Camino de vuelta:

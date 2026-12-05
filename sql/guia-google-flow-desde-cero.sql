@@ -26,9 +26,10 @@ select titulo, slug, publicada, contenido_url from public.guides where id = '736
 --   portada_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/portadas/1786124387196_genera-imagenes-y-videos-gratis-con-google-flow.jpg'
 -- where id = '736a6a8e-3aa6-4454-8924-ffbcb9f34730';
 
--- 5 dic 2026 · Plan 19, tanda 1 (ejecutó Claude Opus 5.5). SIN APLICAR: la fila sigue en 1795871376000 hasta la revisión.
+-- 5 dic 2026 · Plan 19, tanda 1 (ejecutó Claude Opus 5.5). Venía de 1795871376000.
 -- El aviso de los modelos que salían "el 5 de dic" pasa a una frase sin fecha: si ves "Dejará de estar
 -- disponible", no lo uses (en Flow, el 5 dic la fecha ya decía 7 de dic).
+-- Revisó Claude Fable 5.2 el 5 dic 2026 y quedó APLICADO (fila actualizada por REST, comprobada en ver-recurso.html).
 update public.guides
 set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796489687000_google-flow-desde-cero.html'
 where id = '736a6a8e-3aa6-4454-8924-ffbcb9f34730';

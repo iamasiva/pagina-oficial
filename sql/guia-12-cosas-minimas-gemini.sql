@@ -59,14 +59,15 @@ where id = '868dd8d2-db92-48ce-8519-4aeb68caa631';
 --     descripcion = 'Abres Gemini, preguntas algo, lees y cierras. Eso es usarlo como buscador. Estas son las 12 cosas mínimas que ya deberías estar haciendo con él, cada una con dónde está, cómo se hace en 3 pasos y un prompt listo para copiar.'
 -- where id = '868dd8d2-db92-48ce-8519-4aeb68caa631';
 
--- 5 dic 2026 · Plan 19, tanda 1 (ejecutó Claude Opus 5.5). SIN APLICAR: la fila sigue en 1796402036000 hasta la revisión.
+-- 5 dic 2026 · Plan 19, tanda 1 (ejecutó Claude Opus 5.5). Venía de 1796402036000.
 -- Ficha 02 sin "@Gmail" escrito (se elige de la lista, dos textos); 06 por Gemini Notebook (en Gemini no salió el
 -- audio el 2 ni el 5 dic); 07 con los pasos de WhatsApp de su ayuda, .ogg probado y animación de la ventana de
 -- archivos (Mac o Windows); 01, 05, 10 y 12 con lo que faltaba.
+-- Revisó Claude Fable 5.2 el 5 dic 2026 y quedó APLICADO (fila actualizada por REST, comprobada en ver-recurso.html).
+-- Correcciones de la revisión (versión 1796490828000; la 1796489865000 de la ejecución no llegó a estar en vivo): ficha 06 con el plan de Gemini Notebook y enlace a la animación del audio; ficha 07 dice que la ayuda de WhatsApp habla de archivos multimedia y que con una nota de voz no se recorrió; aviso del celular y pie.
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796489865000_12-cosas-minimas-gemini.html'
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796490828000_12-cosas-minimas-gemini.html'
 where id = '868dd8d2-db92-48ce-8519-4aeb68caa631';
 
--- (La subida 1796489687000 quedó vieja: a la final se le sumó el texto para copiar de la ficha 10.)
 -- Camino de vuelta:
 -- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796402036000_12-cosas-minimas-gemini.html' where id = '868dd8d2-db92-48ce-8519-4aeb68caa631';

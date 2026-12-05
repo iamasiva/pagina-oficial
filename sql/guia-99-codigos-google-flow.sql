@@ -37,11 +37,13 @@ select titulo, slug, es_premium, publicada from public.guides where slug = '99-c
 -- Para volver atrás, la v2:
 -- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1789146952000_99-codigos-google-flow-v2.html' where id = 'f6538a19-cdea-43b2-8028-ceba43616194';
 
--- 5 dic 2026 · Plan 19, tanda 1 (ejecutó Claude Opus 5.5). SIN APLICAR: la fila sigue en 1796165778000 hasta la revisión.
+-- 5 dic 2026 · Plan 19, tanda 1 (ejecutó Claude Opus 5.5). Venía de 1796165778000.
 -- Junto al catálogo, cómo se usa lo que copias (tu escena, el código después y el modo según la tarjeta); después
 -- de "Copiar toma", dónde se pega en Flow; ejemplo del armador en español.
+-- Revisó Claude Fable 5.2 el 5 dic 2026 y quedó APLICADO (fila actualizada por REST, comprobada en ver-recurso.html).
+-- Correcciones de la revisión (versión 1796490828000; la 1796489687000 de la ejecución no llegó a estar en vivo): un código de movimiento sobre una imagen ya hecha va solo, sin escena.
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796489687000_99-codigos-google-flow.html'
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796490828000_99-codigos-google-flow.html'
 where id = 'f6538a19-cdea-43b2-8028-ceba43616194';
 
 -- Camino de vuelta:

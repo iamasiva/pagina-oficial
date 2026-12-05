@@ -42,12 +42,14 @@ where id = 'b0ce9886-4bcf-4541-b54a-c71abc42c972';
 --     descripcion = 'Tu cuaderno de Gemini Notebooks te omite datos, responde con la fuente equivocada y te diluye las respuestas. No es por la cantidad de fuentes, es por el desorden. Este método de 3 notas por categoría lo arregla en 5 pasos.'
 -- where id = 'b0ce9886-4bcf-4541-b54a-c71abc42c972';
 
--- 5 dic 2026 · Plan 19, tanda 1 (ejecutó Claude Opus 5.5). SIN APLICAR: la fila sigue en 1796229544000 hasta la revisión.
+-- 5 dic 2026 · Plan 19, tanda 1 (ejecutó Claude Opus 5.5). Venía de 1796229544000.
 -- Probado con dos categorías y 24 fuentes: qué hacer con CONTINUAR (continúa hasta la Verificación, cada parte es
 -- su nota), guardar la nota dentro de la secuencia del paso 2, textos para pedir lo que falta y el paso 5 con las
 -- notas de todas las categorías (animación nueva). Los tres prompts no cambian.
+-- Revisó Claude Fable 5.2 el 5 dic 2026 y quedó APLICADO (fila actualizada por REST, comprobada en ver-recurso.html).
+-- Correcciones de la revisión (versión 1796490828000; la 1796489687000 de la ejecución no llegó a estar en vivo): el paso 5 cuenta las notas en partes; los pasos 3 y 4 dicen qué hacer con CONTINUAR.
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796489687000_metodo-3-notas.html'
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796490828000_metodo-3-notas.html'
 where id = 'b0ce9886-4bcf-4541-b54a-c71abc42c972';
 
 -- Camino de vuelta:
