@@ -14,6 +14,13 @@ values ('Opus vs Neon: edita videos, crea motion graphics y páginas animadas co
   'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/portadas/1796428047000_opus-vs-neon.jpg',
   'opus-vs-neon');
 
+-- 5 dic 2026 (aplicado por REST): portada definitiva de Sergio y guía con el
+-- Paso D "Instala todo con un solo mensaje" y mensajes de instalación para principiantes.
+update public.guides set
+  contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796479312000_opus-vs-neon.html',
+  portada_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/portadas/1796479312000_opus-vs-neon.jpg'
+where slug = 'opus-vs-neon';
+
 -- Verificación
 select titulo, slug, es_premium, publicada from public.guides where slug = 'opus-vs-neon';
 
