@@ -24,5 +24,5 @@ where slug = 'opus-vs-neon';
 -- Verificación
 select titulo, slug, es_premium, publicada from public.guides where slug = 'opus-vs-neon';
 
--- Para encenderla en el catálogo:
--- update public.guides set publicada = true where slug = 'opus-vs-neon';
+-- 5 dic 2026: encendida en el catálogo (aplicado por REST, lo pidió Sergio).
+update public.guides set publicada = true where slug = 'opus-vs-neon';
