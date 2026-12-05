@@ -40,6 +40,12 @@ update public.guides set
   contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796483260000_opus-vs-neon.html'
 where slug = 'opus-vs-neon';
 
+-- 5 dic 2026 (aplicado por REST): animación de las tres imágenes de referencia, aviso de
+-- ir guardando el estilo en ESTILO.md y la voz es_MX-claude-high rotulada como mujer.
+update public.guides set
+  contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796483467000_opus-vs-neon.html'
+where slug = 'opus-vs-neon';
+
 -- Verificación
 select titulo, slug, es_premium, publicada from public.guides where slug = 'opus-vs-neon';
 

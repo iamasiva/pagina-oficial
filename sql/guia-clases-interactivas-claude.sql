@@ -19,3 +19,9 @@ select titulo, slug, es_premium, publicada from public.guides where slug = 'clas
 
 -- El día del video, para que salga en el catálogo, correr también en Supabase > SQL Editor:
 -- update public.guides set publicada = true where slug = 'clases-interactivas-claude';
+
+-- 5 dic 2026 (aplicado por REST): la voz de Piper es_MX-claude-high estaba rotulada
+-- "México · hombre" y es una voz de mujer. Corregido el rótulo.
+update public.guides set
+  contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796483467000_clases-interactivas-claude.html'
+where slug = 'clases-interactivas-claude';
