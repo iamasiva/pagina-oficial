@@ -27,6 +27,13 @@ update public.guides set
   contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796480102000_opus-vs-neon.html'
 where slug = 'opus-vs-neon';
 
+-- 5 dic 2026 (aplicado por REST): el ejercicio de la parte 1 ofrece "Usar tomas ya
+-- grabadas" (5 tomas de ejemplo hechas en Buzzy, en contenido/opus-vs-neon/1796482647000_*)
+-- o "Voy a grabarme yo".
+update public.guides set
+  contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796482748000_opus-vs-neon.html'
+where slug = 'opus-vs-neon';
+
 -- Verificación
 select titulo, slug, es_premium, publicada from public.guides where slug = 'opus-vs-neon';
 
