@@ -63,3 +63,27 @@ where id = '2a83b461-eca8-4679-87df-f2286906b392';
 -- set contenido_url = 'https://api.iamasiva.co/storage/v1/object/public/contenido/1792710240000_50-motion-graphics.html',
 --     descripcion = 'Los motion graphics que ves en los videos de IA MASIVA se hacen con código, pero sin programar: se los pides a Antigravity, Claude Code o Codex. Esta biblioteca trae 50 animaciones listas para ver, sin audio, cada una con su video de referencia, su carpeta editable y el prompt que se arma con tu contenido, más la preparación paso a paso de tu herramienta desde el chat. Eliges un diseño, adjuntas tu información y la IA lo adapta a tu historia. Gratis.'
 -- where id = '2a83b461-eca8-4679-87df-f2286906b392';
+
+-- ===================================================================================================================
+-- Plan 19 (claridad), tanda 2b · 5 dic 2026 · SIN APLICAR (lo aplica la revisión)
+-- Que nadie se pierda aunque no sepa nada. Paso 01 nuevo: crear la carpeta mis-animaciones en la carpeta de usuario, con
+-- animación (Finder o Explorador, Mac o Windows). La preparación pasa de tres bloques a dos mensajes: "Instala todo con un
+-- solo mensaje" (en tono profesional, se arma según el computador: Homebrew en Mac, winget en Windows; no pide la contraseña)
+-- y el video de prueba de siempre, sin cambios. Node.js, FFmpeg, HyperFrames, skill y plugin se explican al lado del mensaje.
+-- Cada app dice qué botón tocar cuando pide permiso, hasta donde lo dicen sus capturas o su documentación. ChatGPT y
+-- Antigravity dicen de frente que ahí fuimos directo al diseño (4 dic) y mandan a la biblioteca; el mensaje queda para cuando
+-- la app diga que le falta algo. En la ventana de cada diseño, los caminos que funcionaron van en los pasos: el MP4 baja como
+-- <id>-referencia.mp4 y el ZIP como <id>.zip con la carpeta <id> adentro (comprobado bajándolos en Chrome sin ventana y en
+-- los 50 ZIP), se pasan a mis-animaciones con animación, y el prompt ya lleva el nombre del archivo. Adjuntar al chat queda
+-- como alternativa, con lo visto o documentado por app. "Codex" pasa a "ChatGPT, modo Work", que es donde se probó.
+-- Versión anterior: contenido/1796413959000.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796509985000_50-motion-graphics.html',
+    descripcion = 'Los motion graphics que ves en los videos de IA MASIVA se hacen con código, pero sin programar: se los pides a Antigravity, Claude Code o ChatGPT. Esta biblioteca trae 50 animaciones listas para ver, sin audio, cada una con su video de referencia, su carpeta editable y el prompt que se arma con tu contenido. La guía te lleva paso a paso: creas tu carpeta de trabajo, preparas tu app con un solo mensaje y pasas el diseño a tu carpeta, con lo que debes ver en cada paso y lo que salió al probarla. Eliges un diseño, escribes tu información y la IA lo adapta a tu historia. La biblioteca es gratis; de las apps, Antigravity tiene plan sin costo, ChatGPT trae el modo Work limitado en su plan gratis y Claude Code pide plan de pago.'
+where id = '2a83b461-eca8-4679-87df-f2286906b392';
+
+-- Camino de vuelta (la versión en vivo antes de esta tanda):
+-- update public.guides
+-- set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796413959000_50-motion-graphics.html',
+--     descripcion = 'Los motion graphics que ves en los videos de IA MASIVA se hacen con código, pero sin programar: se los pides a Antigravity, Claude Code o Codex. Esta biblioteca trae 50 animaciones listas para ver, sin audio, cada una con su video de referencia, su carpeta editable y el prompt que se arma con tu contenido, más la preparación paso a paso desde el chat, con lo que debes ver en cada bloque y lo que salió al probarla con Claude Code. Eliges un diseño, adjuntas tu información y la IA lo adapta a tu historia. La biblioteca es gratis; de las apps, Antigravity tiene plan sin costo, Codex se puede probar con el plan gratis de ChatGPT y Claude Code pide plan de pago.'
+-- where id = '2a83b461-eca8-4679-87df-f2286906b392';
