@@ -36,3 +36,13 @@ select titulo, slug, es_premium, publicada from public.guides where slug = '99-c
 -- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796165778000_99-codigos-google-flow.html' where id = 'f6538a19-cdea-43b2-8028-ceba43616194';
 -- Para volver atrás, la v2:
 -- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1789146952000_99-codigos-google-flow-v2.html' where id = 'f6538a19-cdea-43b2-8028-ceba43616194';
+
+-- 5 dic 2026 · Plan 19, tanda 1 (ejecutó Claude Opus 5.5). SIN APLICAR: la fila sigue en 1796165778000 hasta la revisión.
+-- Junto al catálogo, cómo se usa lo que copias (tu escena, el código después y el modo según la tarjeta); después
+-- de "Copiar toma", dónde se pega en Flow; ejemplo del armador en español.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796489687000_99-codigos-google-flow.html'
+where id = 'f6538a19-cdea-43b2-8028-ceba43616194';
+
+-- Camino de vuelta:
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796165778000_99-codigos-google-flow.html' where id = 'f6538a19-cdea-43b2-8028-ceba43616194';

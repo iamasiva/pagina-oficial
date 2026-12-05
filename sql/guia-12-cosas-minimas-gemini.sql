@@ -58,3 +58,15 @@ where id = '868dd8d2-db92-48ce-8519-4aeb68caa631';
 -- set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1789080223000_12-cosas-minimas-gemini.html',
 --     descripcion = 'Abres Gemini, preguntas algo, lees y cierras. Eso es usarlo como buscador. Estas son las 12 cosas mínimas que ya deberías estar haciendo con él, cada una con dónde está, cómo se hace en 3 pasos y un prompt listo para copiar.'
 -- where id = '868dd8d2-db92-48ce-8519-4aeb68caa631';
+
+-- 5 dic 2026 · Plan 19, tanda 1 (ejecutó Claude Opus 5.5). SIN APLICAR: la fila sigue en 1796402036000 hasta la revisión.
+-- Ficha 02 sin "@Gmail" escrito (se elige de la lista, dos textos); 06 por Gemini Notebook (en Gemini no salió el
+-- audio el 2 ni el 5 dic); 07 con los pasos de WhatsApp de su ayuda, .ogg probado y animación de la ventana de
+-- archivos (Mac o Windows); 01, 05, 10 y 12 con lo que faltaba.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796489865000_12-cosas-minimas-gemini.html'
+where id = '868dd8d2-db92-48ce-8519-4aeb68caa631';
+
+-- (La subida 1796489687000 quedó vieja: a la final se le sumó el texto para copiar de la ficha 10.)
+-- Camino de vuelta:
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796402036000_12-cosas-minimas-gemini.html' where id = '868dd8d2-db92-48ce-8519-4aeb68caa631';
