@@ -37,3 +37,17 @@ where slug = 'tu-primera-clave-de-api';
 
 -- 4 dic 2026: ENCENDIDA en el catálogo por la API REST, como pidió Sergio ("lo que vaya quedando lo vas encendiendo").
 update public.guides set publicada = true where slug = 'tu-primera-clave-de-api';
+
+-- ===================================================================================================================
+-- Plan 19 (claridad), tanda 4a · 5 dic 2026 · SIN APLICAR (lo aplica la revisión por la API REST)
+-- Tu primera clave de API: paso nuevo 2 "Antes de crearla: deja abierto tu lugar seguro", con selector (Contraseñas de
+-- Google, probado con una clave de mentira; Contraseñas de Apple, según su ayuda; una nota) y animación; el paso 4 enseña el
+-- salto a esa pestaña, pegar, revisar con el ojo y guardar, con animación nueva. "Token" con un solo sentido. La dirección
+-- de la consola es un enlace. Los pasos se corren un número (Crea tu clave es el 3).
+-- Versión en vivo antes de este cambio: contenido/1796402081000_tu-primera-clave-de-api.html.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796529898000_tu-primera-clave-de-api.html'
+where id = '9c5eb53c-66c9-4606-92a3-b26f5891304a';
+
+-- Camino de vuelta:
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796402081000_tu-primera-clave-de-api.html' where id = '9c5eb53c-66c9-4606-92a3-b26f5891304a';
