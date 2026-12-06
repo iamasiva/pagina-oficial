@@ -26,16 +26,17 @@ where id = '8f6330b9-1bb7-47e9-b119-cf6a3ce343e1';
 -- where id = '8f6330b9-1bb7-47e9-b119-cf6a3ce343e1';
 
 -- ===================================================================================================================
--- Plan 19 (claridad), tanda 4a · 5 dic 2026 · SIN APLICAR (lo aplica la revisión por la API REST)
+-- Plan 19 (claridad), tanda 4a · 5 dic 2026 · APLICADO por la API REST en la revisión (5 dic 2026)
 -- 30 trabajos: paso nuevo "Pruébalo ya" en Gemini (Programado, tres puntos, Ejecutar ahora), corrido el 5 dic: la entrega
 -- llega en la conversación de la tarea en cerca de un minuto y medio. ChatGPT: Run now y los avisos en un recuadro opcional,
 -- según la ayuda. Una versión del primer trabajo para cuentas sin plan. Cómo conectar el correo una vez (de la ayuda).
 -- Los cuatro casos "Solo la web" terminan con "Entrégamelo aquí, en el chat. No uses mi correo ni otras apps.". Palabras
 -- de los casos explicadas (CRM, dashboard, digest, disparador, SOP, MCP). El constructor se llena con un ejemplo con un clic.
 -- En ChatGPT no hay un botón para apagar todo. Se arregla la frase "solo si se cumple un fabricante anuncia...".
+-- Subida de la ejecución, sin usar: contenido/1796529898000. La revisión sumó correcciones (plan-19-claridad.md, sección 11).
 -- Versión en vivo antes de este cambio: contenido/1796266313000_30-trabajos-para-la-ia.html.
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796529898000_30-trabajos-para-la-ia.html'
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796532416000_30-trabajos-para-la-ia.html'
 where id = '8f6330b9-1bb7-47e9-b119-cf6a3ce343e1';
 
 -- Camino de vuelta:
