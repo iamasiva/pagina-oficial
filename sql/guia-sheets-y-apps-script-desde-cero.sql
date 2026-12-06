@@ -42,3 +42,14 @@ where slug = 'sheets-y-apps-script-desde-cero';
 
 -- 4 dic 2026: ENCENDIDA en el catálogo por la API REST, como pidió Sergio ("lo que vaya quedando lo vas encendiendo").
 update public.guides set publicada = true where slug = 'sheets-y-apps-script-desde-cero';
+
+-- ===================================================================================================================
+-- Plan 19 (claridad), tanda 4b · 6 dic 2026 · SIN APLICAR (lo aplica la revisión por la API REST)
+-- Sheets y Apps Script: cada bloque de código va junto al paso donde se pega; la dirección de Apps vinculadas es un enlace.
+-- Versión en vivo antes de este cambio: contenido/1796402618000_sheets-y-apps-script-desde-cero.html.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796533663000_sheets-y-apps-script-desde-cero.html'
+where id = '4dd3f99e-0853-474b-ad09-3fdf055c420f';
+
+-- Camino de vuelta:
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796402618000_sheets-y-apps-script-desde-cero.html' where id = '4dd3f99e-0853-474b-ad09-3fdf055c420f';

@@ -20,3 +20,15 @@ where id = '67f99c5a-7646-41d7-8fd1-7e3fcb816bae';
 -- update public.guides
 -- set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1786576700699_prompt-translator.html'
 -- where id = '67f99c5a-7646-41d7-8fd1-7e3fcb816bae';
+
+-- ===================================================================================================================
+-- Plan 19 (claridad), tanda 4b · 6 dic 2026 · SIN APLICAR (lo aplica la revisión por la API REST)
+-- Prompt Translator: ChatGPT con los nombres en español (ayuda de OpenAI en español); Claude con un paso para guardar y otro
+-- para comprobar que quedó; antes de las pruebas dice en qué herramientas se corrieron (Gemini y Claude Code) y en cuáles no.
+-- Versión en vivo antes de este cambio: contenido/1796268390000_prompt-translator.html.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796533663000_prompt-translator.html'
+where id = '67f99c5a-7646-41d7-8fd1-7e3fcb816bae';
+
+-- Camino de vuelta:
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796268390000_prompt-translator.html' where id = '67f99c5a-7646-41d7-8fd1-7e3fcb816bae';

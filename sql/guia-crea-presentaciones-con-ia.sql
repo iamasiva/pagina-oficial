@@ -30,3 +30,17 @@ where id = '921a8ce3-109e-437d-b693-a44faa8af29b';
 -- set contenido_url = 'https://api.iamasiva.co/storage/v1/object/public/contenido/1791036914000_crea-presentaciones-con-ia-v2.html',
 --     descripcion = 'Le pides a la IA una presentación y el resultado es genérico: elige las imágenes, reordena el contenido y nunca suena como tú escribes. La solución no es pedir mejor, es darle un guion: una tabla de Google Sheets que Gemini Notebook lee fila por fila, generando exactamente lo que escribiste en cada diapositiva. Incluye la plantilla en Excel lista para descargar y el prompt exacto, todo gratis.'
 -- where id = '921a8ce3-109e-437d-b693-a44faa8af29b';
+
+-- ===================================================================================================================
+-- Plan 19 (claridad), tanda 4b · 6 dic 2026 · SIN APLICAR (lo aplica la revisión por la API REST)
+-- Presentaciones con IA: el armador dice cómo escribir el nombre del archivo (sin espacios, con extensión, sin caras) justo
+-- cuando lo pide; la plantilla de Excel avisa que trae el ejemplo de una veterinaria inventada; subir las imágenes a Drive va en
+-- pasos (la ventana de archivos y cómo elegir varias), con la animación del kit "elegir" en Mac o Windows; la descarga final
+-- dice que queda en Descargas.
+-- Versión en vivo antes de este cambio: contenido/1796238926000_crea-presentaciones-con-ia.html.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796533663000_crea-presentaciones-con-ia.html'
+where id = '921a8ce3-109e-437d-b693-a44faa8af29b';
+
+-- Camino de vuelta:
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796238926000_crea-presentaciones-con-ia.html' where id = '921a8ce3-109e-437d-b693-a44faa8af29b';

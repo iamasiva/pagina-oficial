@@ -47,3 +47,15 @@ where id = '736a6a8e-3aa6-4454-8924-ffbcb9f34730';
 
 -- Camino de vuelta:
 -- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796489687000_google-flow-desde-cero.html' where id = '736a6a8e-3aa6-4454-8924-ffbcb9f34730';
+
+-- ===================================================================================================================
+-- Plan 19 (claridad), tanda 4b · 6 dic 2026 · SIN APLICAR (lo aplica la revisión por la API REST)
+-- Google Flow desde cero: el paso 3 nombra el modelo de video (Omni 1.2 Flash) y tiene animación nueva, visto el 6 dic en un
+-- proyecto de prueba borrado, sin gastar créditos; edad verificada con los pasos de la ayuda de Google.
+-- Versión en vivo antes de este cambio: contenido/1796497315000_google-flow-desde-cero.html.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796533663000_google-flow-desde-cero.html'
+where id = '736a6a8e-3aa6-4454-8924-ffbcb9f34730';
+
+-- Camino de vuelta:
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796497315000_google-flow-desde-cero.html' where id = '736a6a8e-3aa6-4454-8924-ffbcb9f34730';
