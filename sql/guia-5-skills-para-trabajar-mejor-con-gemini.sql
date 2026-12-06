@@ -24,3 +24,18 @@ where id = '34c2bcf8-97df-4e43-98c2-d39edf5cb41e';
 -- Camino de vuelta:
 -- update public.guides set contenido_url = 'https://api.iamasiva.co/storage/v1/object/public/contenido/1792275392266_n2gvblbfl38.html'
 -- where id = '34c2bcf8-97df-4e43-98c2-d39edf5cb41e';
+
+-- ===================================================================================================================
+-- Plan 19 (claridad), tanda 3b · 5 dic 2026 · SIN APLICAR (lo aplica la revisión por la API REST)
+-- 5 Skills para Gemini: el camino de Safari pasa a los pasos de subir y a la animación (la carpeta que deja Safari, resaltada);
+-- la animación muestra la ventana de archivos de Mac o Windows (kit "elegir"); el CSV de la prueba se baja con un botón
+-- (contenido/1796522608000_ventas-prueba-ia-masiva.csv) y tiene pasos para adjuntarlo; la de las cinco juntas se llama con
+-- @ia-masiva (probada el 5 dic con el .zip del botón y el CSV: igual que la skill sola); "recarga la página" si no sale con @;
+-- Anki pasa a un recuadro "Opcional, sin probar"; dónde se sube según el hecho común #1.
+-- Versión en vivo antes de este cambio: contenido/1796418709000_5-skills-para-trabajar-mejor-con-gemini.html.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796524132000_5-skills-para-trabajar-mejor-con-gemini.html'
+where id = '34c2bcf8-97df-4e43-98c2-d39edf5cb41e';
+
+-- Camino de vuelta:
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796418709000_5-skills-para-trabajar-mejor-con-gemini.html' where id = '34c2bcf8-97df-4e43-98c2-d39edf5cb41e';

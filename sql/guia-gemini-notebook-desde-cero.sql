@@ -21,3 +21,17 @@ select titulo, slug, es_premium, publicada from public.guides where slug = 'gemi
 
 -- Cuando quieras que salga en el catálogo, correr también en Supabase > SQL Editor:
 -- update public.guides set publicada = true where slug = 'gemini-notebook-desde-cero';
+
+-- ===================================================================================================================
+-- Plan 19 (claridad), tanda 3b · 5 dic 2026 · SIN APLICAR (lo aplica la revisión por la API REST)
+-- Gemini Notebook desde cero: subir un documento propio en pasos numerados, con animación nueva (kit "elegir", Mac o
+-- Windows); cómo volver a la pestaña de Gemini al final del paso 4 y al empezar el paso 6; el plan B por notebook.google.com
+-- numerado (+ Nuevo cuaderno, Cuaderno sin título, Texto copiado, Insertar), visto el 5 dic; el campo del nombre dice
+-- "Proyecto o idea".
+-- Versión en vivo antes de este cambio: contenido/1795810960000_gemini-notebook-desde-cero.html.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796524132000_gemini-notebook-desde-cero.html'
+where id = '3c186f24-2a97-4061-9343-0ff15ad22725';
+
+-- Camino de vuelta:
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1795810960000_gemini-notebook-desde-cero.html' where id = '3c186f24-2a97-4061-9343-0ff15ad22725';
