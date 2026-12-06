@@ -25,7 +25,7 @@ select titulo, slug, es_premium, publicada from public.guides where id = '69e1d0
 -- where id = '69e1d0ce-01f7-4432-b988-9edb78f663b2';
 
 -- ===================================================================================================================
--- Plan 19 (claridad), tanda 3a · 5 dic 2026 · SIN APLICAR (lo aplica la revisión)
+-- Plan 19 (claridad), tanda 3a · 5 dic 2026 · APLICADO por la API REST en la revisión (5 dic 2026)
 -- Las tres guías de skill (y el básico) bajan ahora un .zip con nombre propio y, adentro, una carpeta con el SKILL.md: así no
 -- chocan entre sí ni con otro SKILL.md en Descargas. Probado el 5 dic: Gemini acepta el .zip (Crear, Subir) y pasa directo a
 -- la hoja ya llena. Los pasos dicen dónde queda el archivo (Descargas), cómo se elige en la ventana de archivos (con animación
@@ -34,9 +34,10 @@ select titulo, slug, es_premium, publicada from public.guides where id = '69e1d0
 -- Básico de skills: las dos descargas bajan <nombre-de-la-skill>.zip; subirla ya hecha con la ventana de archivos y animación;
 -- Agregar archivos también a una skill ya creada (Editar de forma manual); los archivos de las Gems que no pasaron, con los
 -- pasos y la fecha de la ayuda (17 dic 2026).
--- Versión anterior: contenido/1795802206000.
+-- Revisión: si la skill recién creada no sale con @, recargar la página.
+-- Versión anterior: contenido/1795802206000. Subida de la ejecución, sin usar: contenido/1796519178000.
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796519178000_skills-de-gemini.html'
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796521870000_skills-de-gemini.html'
 where id = '69e1d0ce-01f7-4432-b988-9edb78f663b2';
 
 -- Camino de vuelta:

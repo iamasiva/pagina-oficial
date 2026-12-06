@@ -29,7 +29,7 @@ where id = 'ca493426-4e35-4c76-97fa-8620164312df';
 -- where id = 'ca493426-4e35-4c76-97fa-8620164312df';
 
 -- ===================================================================================================================
--- Plan 19 (claridad), tanda 3a · 5 dic 2026 · SIN APLICAR (lo aplica la revisión)
+-- Plan 19 (claridad), tanda 3a · 5 dic 2026 · APLICADO por la API REST en la revisión (5 dic 2026)
 -- Las tres guías de skill (y el básico) bajan ahora un .zip con nombre propio y, adentro, una carpeta con el SKILL.md: así no
 -- chocan entre sí ni con otro SKILL.md en Descargas. Probado el 5 dic: Gemini acepta el .zip (Crear, Subir) y pasa directo a
 -- la hoja ya llena. Los pasos dicen dónde queda el archivo (Descargas), cómo se elige en la ventana de archivos (con animación
@@ -38,9 +38,10 @@ where id = 'ca493426-4e35-4c76-97fa-8620164312df';
 -- Nano Banana (decisión 6.1 por defecto): la portada ya no dice "entrenada con 1.000 prompts"; la base de 1.000 prompts va
 -- aparte, pasada a Excel (contenido/1796518125000_1000-prompts-nano-banana.xlsx), con pasos para abrirla en Excel, Numbers o
 -- Hojas de cálculo de Google. La descripción del catálogo cambia por lo mismo.
--- Versión anterior: contenido/1796405769000.
+-- Revisión: la base abre en Excel "o en Numbers si lo tienes" (no todos los Mac lo traen); la @ después de recargar.
+-- Versión anterior: contenido/1796405769000. Subida de la ejecución, sin usar: contenido/1796519178000.
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796519178000_nano-banana.html',
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796521870000_nano-banana.html',
     descripcion = 'La diferencia entre una imagen mediocre y una excelente casi siempre está en el prompt. Esta skill de Gemini (antes gema) se especializa en construirlos: tú describes la idea y ella arma la instrucción. Con el archivo listo para subirla y, de regalo, 1.000 prompts reales en una hoja de cálculo.'
 where id = 'ca493426-4e35-4c76-97fa-8620164312df';
 

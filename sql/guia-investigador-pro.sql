@@ -32,7 +32,7 @@ where id = '34e1b9e0-f218-4b85-a50e-d6a66141fa71';
 -- where id = '34e1b9e0-f218-4b85-a50e-d6a66141fa71';
 
 -- ===================================================================================================================
--- Plan 19 (claridad), tanda 3a · 5 dic 2026 · SIN APLICAR (lo aplica la revisión)
+-- Plan 19 (claridad), tanda 3a · 5 dic 2026 · APLICADO por la API REST en la revisión (5 dic 2026)
 -- Las tres guías de skill (y el básico) bajan ahora un .zip con nombre propio y, adentro, una carpeta con el SKILL.md: así no
 -- chocan entre sí ni con otro SKILL.md en Descargas. Probado el 5 dic: Gemini acepta el .zip (Crear, Subir) y pasa directo a
 -- la hoja ya llena. Los pasos dicen dónde queda el archivo (Descargas), cómo se elige en la ventana de archivos (con animación
@@ -41,9 +41,12 @@ where id = '34e1b9e0-f218-4b85-a50e-d6a66141fa71';
 -- Investigador Pro: las 77.699 letras entran completas al pegarlas en Crear de forma manual (probado). Deep Research con la
 -- skill puesta: probado el 5 dic; hace su propio informe, sin el método de la skill (la ayuda dice que no son compatibles):
 -- la guía lo dice y lo muestra. SOP, taxonomía y Zettelkasten se explican la primera vez.
--- Versión anterior: contenido/1796405765000.
+-- Revisión: se probó el camino que la guía recomienda (la skill con @, sin Deep Research) con el .zip que baja el botón: la
+-- respuesta no trae nivel de confianza ni enlaces a la primera; la guía lo muestra y da el pedido para copiar que sí los trae.
+-- Recién creada, la skill no sale con @ hasta recargar la página.
+-- Versión anterior: contenido/1796405765000. Subida de la ejecución, sin usar: contenido/1796519178000.
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796519178000_investigador-pro.html'
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796521870000_investigador-pro.html'
 where id = '34e1b9e0-f218-4b85-a50e-d6a66141fa71';
 
 -- Camino de vuelta:

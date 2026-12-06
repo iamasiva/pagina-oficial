@@ -27,7 +27,7 @@ where id = 'cee7c5f0-a4d6-424d-bae1-05bcf8ef0084';
 -- where id = 'cee7c5f0-a4d6-424d-bae1-05bcf8ef0084';
 
 -- ===================================================================================================================
--- Plan 19 (claridad), tanda 3a · 5 dic 2026 · SIN APLICAR (lo aplica la revisión)
+-- Plan 19 (claridad), tanda 3a · 5 dic 2026 · APLICADO por la API REST en la revisión (5 dic 2026)
 -- Las tres guías de skill (y el básico) bajan ahora un .zip con nombre propio y, adentro, una carpeta con el SKILL.md: así no
 -- chocan entre sí ni con otro SKILL.md en Descargas. Probado el 5 dic: Gemini acepta el .zip (Crear, Subir) y pasa directo a
 -- la hoja ya llena. Los pasos dicen dónde queda el archivo (Descargas), cómo se elige en la ventana de archivos (con animación
@@ -36,9 +36,11 @@ where id = 'cee7c5f0-a4d6-424d-bae1-05bcf8ef0084';
 -- Rostros: paso 2 con la carpeta fotos-personaje (animación), cómo pasar las fotos del celular (Google Fotos, AirDrop,
 -- WhatsApp, de su ayuda oficial) y, en el paso 3, elegir las 10 a la vez con Shift (animación). Textos para copiar donde
 -- antes decía "usa el truco del final" y para cuando no sale la imagen.
--- Versión anterior: contenido/1796405772000.
+-- Revisión: si las fotos están en Google Fotos se eligen desde Gemini (+, Más cargas, Google Fotos; visto el 5 dic), sin
+-- pasarlas al computador; pasar a la carpeta con copiar y pegar; qué hacer si AirDrop las deja en la app Fotos (ayuda de Apple).
+-- Versión anterior: contenido/1796405772000. Subida de la ejecución, sin usar: contenido/1796519178000.
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796519178000_consistencia-rostros-nano-banana.html'
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796521870000_consistencia-rostros-nano-banana.html'
 where id = 'cee7c5f0-a4d6-424d-bae1-05bcf8ef0084';
 
 -- Camino de vuelta:
