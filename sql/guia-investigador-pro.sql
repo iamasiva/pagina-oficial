@@ -30,3 +30,21 @@ where id = '34e1b9e0-f218-4b85-a50e-d6a66141fa71';
 --     titulo = 'Investigador Pro, gema de Gemini',
 --     descripcion = 'Gemini busca rápido, pero no necesariamente busca bien, y con fuentes flojas cualquier investigación se cae. Esta gema le pone método: criterio para elegir fuentes y verificación de lo que encuentra. Con el archivo listo para instalarla.'
 -- where id = '34e1b9e0-f218-4b85-a50e-d6a66141fa71';
+
+-- ===================================================================================================================
+-- Plan 19 (claridad), tanda 3a · 5 dic 2026 · SIN APLICAR (lo aplica la revisión)
+-- Las tres guías de skill (y el básico) bajan ahora un .zip con nombre propio y, adentro, una carpeta con el SKILL.md: así no
+-- chocan entre sí ni con otro SKILL.md en Descargas. Probado el 5 dic: Gemini acepta el .zip (Crear, Subir) y pasa directo a
+-- la hoja ya llena. Los pasos dicen dónde queda el archivo (Descargas), cómo se elige en la ventana de archivos (con animación
+-- Mac o Windows) y qué hacer si Safari lo abre solo. Dónde se sube: en gemini.google.com (las dos páginas de la ayuda no
+-- coinciden sobre la app de Mac). Aviso del celular escrito para cada guía.
+-- Investigador Pro: las 77.699 letras entran completas al pegarlas en Crear de forma manual (probado). Deep Research con la
+-- skill puesta: probado el 5 dic; hace su propio informe, sin el método de la skill (la ayuda dice que no son compatibles):
+-- la guía lo dice y lo muestra. SOP, taxonomía y Zettelkasten se explican la primera vez.
+-- Versión anterior: contenido/1796405765000.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796519178000_investigador-pro.html'
+where id = '34e1b9e0-f218-4b85-a50e-d6a66141fa71';
+
+-- Camino de vuelta:
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796405765000_investigador-pro.html' where id = '34e1b9e0-f218-4b85-a50e-d6a66141fa71';
