@@ -47,3 +47,15 @@ where id = 'ca493426-4e35-4c76-97fa-8620164312df';
 
 -- Camino de vuelta:
 -- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796405769000_nano-banana.html', descripcion = 'La diferencia entre una imagen mediocre y una excelente casi siempre está en el prompt. Esta skill de Gemini (antes gema) se especializa en construirlos, entrenada con mil que ya funcionaron. Tú describes la idea y ella arma la instrucción. Con el archivo listo para subirla.' where id = 'ca493426-4e35-4c76-97fa-8620164312df';
+
+-- ===================================================================================================================
+-- Plan 19 (claridad), revisión de la tanda 3b · 5 dic 2026 · APLICADO por la API REST (5 dic 2026)
+-- Arreglo de la animación: la ventana de archivos tapaba el cursor y el recuadro que resalta. Son dos líneas de CSS
+-- (.mg-escena .mg-foco y .mg-escena .mg-cursor por encima de la ventana). El texto de la guía no cambia.
+-- Versión anterior: contenido/1796521870000.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796526950000_nano-banana.html'
+where id = 'ca493426-4e35-4c76-97fa-8620164312df';
+
+-- Camino de vuelta:
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796521870000_nano-banana.html' where id = 'ca493426-4e35-4c76-97fa-8620164312df';

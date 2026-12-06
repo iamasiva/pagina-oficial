@@ -51,3 +51,15 @@ where id = '34e1b9e0-f218-4b85-a50e-d6a66141fa71';
 
 -- Camino de vuelta:
 -- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796405765000_investigador-pro.html' where id = '34e1b9e0-f218-4b85-a50e-d6a66141fa71';
+
+-- ===================================================================================================================
+-- Plan 19 (claridad), revisión de la tanda 3b · 5 dic 2026 · APLICADO por la API REST (5 dic 2026)
+-- Arreglo de la animación: la ventana de archivos tapaba el cursor y el recuadro que resalta. Son dos líneas de CSS
+-- (.mg-escena .mg-foco y .mg-escena .mg-cursor por encima de la ventana). El texto de la guía no cambia.
+-- Versión anterior: contenido/1796521870000.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796526950000_investigador-pro.html'
+where id = '34e1b9e0-f218-4b85-a50e-d6a66141fa71';
+
+-- Camino de vuelta:
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796521870000_investigador-pro.html' where id = '34e1b9e0-f218-4b85-a50e-d6a66141fa71';

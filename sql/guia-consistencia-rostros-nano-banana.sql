@@ -45,3 +45,15 @@ where id = 'cee7c5f0-a4d6-424d-bae1-05bcf8ef0084';
 
 -- Camino de vuelta:
 -- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796405772000_consistencia-rostros-nano-banana.html' where id = 'cee7c5f0-a4d6-424d-bae1-05bcf8ef0084';
+
+-- ===================================================================================================================
+-- Plan 19 (claridad), revisión de la tanda 3b · 5 dic 2026 · APLICADO por la API REST (5 dic 2026)
+-- Arreglo de la animación: la ventana de archivos tapaba el cursor y el recuadro que resalta. Son dos líneas de CSS
+-- (.mg-escena .mg-foco y .mg-escena .mg-cursor por encima de la ventana). El texto de la guía no cambia.
+-- Versión anterior: contenido/1796521870000.
+update public.guides
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796526950000_consistencia-rostros-nano-banana.html'
+where id = 'cee7c5f0-a4d6-424d-bae1-05bcf8ef0084';
+
+-- Camino de vuelta:
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796521870000_consistencia-rostros-nano-banana.html' where id = 'cee7c5f0-a4d6-424d-bae1-05bcf8ef0084';

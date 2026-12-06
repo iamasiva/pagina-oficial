@@ -23,14 +23,15 @@ select titulo, slug, es_premium, publicada from public.guides where slug = 'gemi
 -- update public.guides set publicada = true where slug = 'gemini-notebook-desde-cero';
 
 -- ===================================================================================================================
--- Plan 19 (claridad), tanda 3b · 5 dic 2026 · SIN APLICAR (lo aplica la revisión por la API REST)
+-- Plan 19 (claridad), tanda 3b · 5 dic 2026 · APLICADO por la API REST en la revisión (5 dic 2026)
 -- Gemini Notebook desde cero: subir un documento propio en pasos numerados, con animación nueva (kit "elegir", Mac o
 -- Windows); cómo volver a la pestaña de Gemini al final del paso 4 y al empezar el paso 6; el plan B por notebook.google.com
 -- numerado (+ Nuevo cuaderno, Cuaderno sin título, Texto copiado, Insertar), visto el 5 dic; el campo del nombre dice
 -- "Proyecto o idea".
+-- Subida de la ejecución, sin usar: contenido/1796524132000. La revisión sumó correcciones (plan-19-claridad.md, sección 11).
 -- Versión en vivo antes de este cambio: contenido/1795810960000_gemini-notebook-desde-cero.html.
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796524132000_gemini-notebook-desde-cero.html'
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796526950000_gemini-notebook-desde-cero.html'
 where id = '3c186f24-2a97-4061-9343-0ff15ad22725';
 
 -- Camino de vuelta:
