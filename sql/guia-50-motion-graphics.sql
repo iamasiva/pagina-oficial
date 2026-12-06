@@ -65,7 +65,7 @@ where id = '2a83b461-eca8-4679-87df-f2286906b392';
 -- where id = '2a83b461-eca8-4679-87df-f2286906b392';
 
 -- ===================================================================================================================
--- Plan 19 (claridad), tanda 2b · 5 dic 2026 · SIN APLICAR (lo aplica la revisión)
+-- Plan 19 (claridad), tanda 2b · 5 dic 2026 · APLICADO por la API REST en la revisión (5 dic 2026)
 -- Que nadie se pierda aunque no sepa nada. Paso 01 nuevo: crear la carpeta mis-animaciones en la carpeta de usuario, con
 -- animación (Finder o Explorador, Mac o Windows). La preparación pasa de tres bloques a dos mensajes: "Instala todo con un
 -- solo mensaje" (en tono profesional, se arma según el computador: Homebrew en Mac, winget en Windows; no pide la contraseña)
@@ -76,9 +76,14 @@ where id = '2a83b461-eca8-4679-87df-f2286906b392';
 -- <id>-referencia.mp4 y el ZIP como <id>.zip con la carpeta <id> adentro (comprobado bajándolos en Chrome sin ventana y en
 -- los 50 ZIP), se pasan a mis-animaciones con animación, y el prompt ya lleva el nombre del archivo. Adjuntar al chat queda
 -- como alternativa, con lo visto o documentado por app. "Codex" pasa a "ChatGPT, modo Work", que es donde se probó.
--- Versión anterior: contenido/1796413959000.
+-- Revisión: abrir la carpeta en cada app pasa de un párrafo a pasos numerados con lo que debes ver; cada "entra a tu
+-- carpeta" dice cómo se llega (Finder, menú Ir, Inicio, o el atajo de la ayuda de Apple; en Windows, Anclar a acceso rápido,
+-- de la ayuda de Microsoft); el último paso visible de cada camino dice dónde queda el video; en ChatGPT y Antigravity se dice
+-- que ahí el video se probó adjunto al chat y no guardado en la carpeta; el mensaje único recupera tres pedidos de los
+-- bloques que corrieron; y salen cinco frases que afirmaban algo sin haberlo visto ni leído.
+-- Versión anterior: contenido/1796413959000. Subida de la ejecución, sin usar: contenido/1796509985000.
 update public.guides
-set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796509985000_50-motion-graphics.html',
+set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796514709000_50-motion-graphics.html',
     descripcion = 'Los motion graphics que ves en los videos de IA MASIVA se hacen con código, pero sin programar: se los pides a Antigravity, Claude Code o ChatGPT. Esta biblioteca trae 50 animaciones listas para ver, sin audio, cada una con su video de referencia, su carpeta editable y el prompt que se arma con tu contenido. La guía te lleva paso a paso: creas tu carpeta de trabajo, preparas tu app con un solo mensaje y pasas el diseño a tu carpeta, con lo que debes ver en cada paso y lo que salió al probarla. Eliges un diseño, escribes tu información y la IA lo adapta a tu historia. La biblioteca es gratis; de las apps, Antigravity tiene plan sin costo, ChatGPT trae el modo Work limitado en su plan gratis y Claude Code pide plan de pago.'
 where id = '2a83b461-eca8-4679-87df-f2286906b392';
 
