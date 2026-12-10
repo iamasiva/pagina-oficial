@@ -22,3 +22,6 @@ select titulo, slug, es_premium, publicada from public.guides where slug = 'agen
 
 -- Versión 3 (10 dic 2026, aplicada por REST): Grok Build con la grabación de Sergio (Start from scratch, Use Existing…, Open Folder).
 -- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796943390000_agente-de-marketing-meta-ads.html' where slug = 'agente-de-marketing-meta-ads';
+
+-- Versión 4 (10 dic 2026, aplicada por REST): computador y app se eligen una sola vez, en Para esta guía necesitas.
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796943860000_agente-de-marketing-meta-ads.html' where slug = 'agente-de-marketing-meta-ads';
