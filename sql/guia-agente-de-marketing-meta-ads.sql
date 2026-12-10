@@ -25,3 +25,6 @@ select titulo, slug, es_premium, publicada from public.guides where slug = 'agen
 
 -- Versión 4 (10 dic 2026, aplicada por REST): computador y app se eligen una sola vez, en Para esta guía necesitas.
 -- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796943860000_agente-de-marketing-meta-ads.html' where slug = 'agente-de-marketing-meta-ads';
+
+-- Versión 5 (10 dic 2026, aplicada por REST): revisión final como principiante (11 bloqueos y 5 retoques corregidos).
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796946619000_agente-de-marketing-meta-ads.html' where slug = 'agente-de-marketing-meta-ads';
