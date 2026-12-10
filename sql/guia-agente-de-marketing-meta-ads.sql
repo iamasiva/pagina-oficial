@@ -19,3 +19,6 @@ select titulo, slug, es_premium, publicada from public.guides where slug = 'agen
 -- animaciones según la app y Mac o Windows, y primeras órdenes rehechas. El zip nuevo del agente es
 -- contenido/1796941365000_AgenteMarketing-v1.0.zip.
 -- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796941949000_agente-de-marketing-meta-ads.html' where slug = 'agente-de-marketing-meta-ads';
+
+-- Versión 3 (10 dic 2026, aplicada por REST): Grok Build con la grabación de Sergio (Start from scratch, Use Existing…, Open Folder).
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796943390000_agente-de-marketing-meta-ads.html' where slug = 'agente-de-marketing-meta-ads';
