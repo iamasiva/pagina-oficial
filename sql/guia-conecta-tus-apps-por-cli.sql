@@ -18,3 +18,7 @@ select titulo, slug, es_premium, publicada from public.guides where slug = 'cone
 -- selector de computador y app (Claude Code, Antigravity, Codex, Grok Build), Para esta guía necesitas,
 -- animaciones con play por paso y prompts que sirven a cualquiera.
 -- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796959397000_conecta-tus-apps-por-cli.html' where slug = 'conecta-tus-apps-por-cli';
+
+-- Versión 3 (10 dic 2026, aplicada por REST): animaciones en bucle de qué es un MCP y qué es una CLI,
+-- «¿Se instala? Sí: son dos piezas» (CLI-Hub y la CLI de cada programa) y sección de instalación propia (paso 2).
+-- update public.guides set contenido_url = 'https://iyiygnfaxiejtlgkkivs.supabase.co/storage/v1/object/public/contenido/1796959959000_conecta-tus-apps-por-cli.html' where slug = 'conecta-tus-apps-por-cli';
